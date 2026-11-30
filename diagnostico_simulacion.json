@@ -1,112 +1,112 @@
 {
  "EUR/USD": {
-  "descarga 5m": "16758 velas de Yahoo Finance",
-  "descarga 15m": "5587 velas de Yahoo Finance",
-  "descarga 1h": "17264 velas de Yahoo Finance",
-  "descarga 4h": "4453 velas de Yahoo Finance",
-  "descarga 1d": "2602 velas de Yahoo Finance",
-  "5m": {
-   "velas": 8000,
-   "evaluadas": 6999,
-   "con estrategia activa": 3933,
-   "ESPERAR": 3933,
-   "fuera de plazo": 0,
-   "señales": 0,
-   "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 3226,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 707
-   }
-  },
-  "15m": {
-   "velas": 5587,
-   "evaluadas": 4586,
-   "con estrategia activa": 2757,
-   "ESPERAR": 2757,
-   "fuera de plazo": 0,
-   "señales": 0,
-   "motivos ESPERAR": {
-    "Las señales iban en contra de la tendencia del plazo mayor.": 844,
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 1913
-   }
-  },
-  "1h": {
-   "velas": 8000,
-   "evaluadas": 6999,
-   "con estrategia activa": 4563,
-   "ESPERAR": 4556,
-   "fuera de plazo": 0,
-   "señales": 7,
-   "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 4470,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 86
-   }
-  },
-  "4h": {
-   "velas": 4453,
-   "evaluadas": 3399,
-   "con estrategia activa": 2344,
-   "ESPERAR": 2344,
-   "fuera de plazo": 0,
-   "señales": 0,
-   "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2287,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 57
-   }
-  }
- },
- "USD/JPY": {
-  "descarga 5m": "16692 velas de Yahoo Finance",
-  "descarga 15m": "5569 velas de Yahoo Finance",
-  "descarga 1h": "17169 velas de Yahoo Finance",
+  "descarga 5m": "16947 velas de Yahoo Finance",
+  "descarga 15m": "5650 velas de Yahoo Finance",
+  "descarga 1h": "17255 velas de Yahoo Finance",
   "descarga 4h": "4450 velas de Yahoo Finance",
-  "descarga 1d": "2603 velas de Yahoo Finance",
+  "descarga 1d": "2600 velas de Yahoo Finance",
   "5m": {
    "velas": 8000,
    "evaluadas": 6999,
-   "con estrategia activa": 5119,
-   "ESPERAR": 5119,
+   "con estrategia activa": 3956,
+   "ESPERAR": 3956,
    "fuera de plazo": 0,
    "señales": 0,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 4169,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 942,
-    "El movimiento típico es demasiado pequeño": 8
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 3048,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 908
    }
   },
   "15m": {
-   "velas": 5569,
-   "evaluadas": 4568,
-   "con estrategia activa": 3389,
-   "ESPERAR": 3389,
+   "velas": 5650,
+   "evaluadas": 4599,
+   "con estrategia activa": 2764,
+   "ESPERAR": 2764,
    "fuera de plazo": 0,
    "señales": 0,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2795,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 594
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 1918,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 846
    }
   },
   "1h": {
    "velas": 8000,
    "evaluadas": 6999,
-   "con estrategia activa": 4905,
-   "ESPERAR": 4891,
-   "fuera de plazo": 14,
-   "señales": 0,
+   "con estrategia activa": 4557,
+   "ESPERAR": 4548,
+   "fuera de plazo": 0,
+   "señales": 9,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 4291,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 600
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 4459,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 89
    }
   },
   "4h": {
    "velas": 4450,
    "evaluadas": 3399,
-   "con estrategia activa": 2358,
-   "ESPERAR": 2262,
-   "fuera de plazo": 9,
-   "señales": 87,
+   "con estrategia activa": 2347,
+   "ESPERAR": 2347,
+   "fuera de plazo": 0,
+   "señales": 0,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 1632,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 630
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2291,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 56
+   }
+  }
+ },
+ "USD/JPY": {
+  "descarga 5m": "16881 velas de Yahoo Finance",
+  "descarga 15m": "5632 velas de Yahoo Finance",
+  "descarga 1h": "17098 velas de Yahoo Finance",
+  "descarga 4h": "4430 velas de Yahoo Finance",
+  "descarga 1d": "2600 velas de Yahoo Finance",
+  "5m": {
+   "velas": 8000,
+   "evaluadas": 6999,
+   "con estrategia activa": 5112,
+   "ESPERAR": 5108,
+   "fuera de plazo": 1,
+   "señales": 3,
+   "motivos ESPERAR": {
+    "Las señales iban en contra de la tendencia del plazo mayor.": 1037,
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 4054,
+    "El movimiento típico es demasiado pequeño": 17
+   }
+  },
+  "15m": {
+   "velas": 5632,
+   "evaluadas": 4599,
+   "con estrategia activa": 3408,
+   "ESPERAR": 3408,
+   "fuera de plazo": 0,
+   "señales": 0,
+   "motivos ESPERAR": {
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2793,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 615
+   }
+  },
+  "1h": {
+   "velas": 8000,
+   "evaluadas": 6999,
+   "con estrategia activa": 4899,
+   "ESPERAR": 4869,
+   "fuera de plazo": 28,
+   "señales": 2,
+   "motivos ESPERAR": {
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 4227,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 642
+   }
+  },
+  "4h": {
+   "velas": 4430,
+   "evaluadas": 3399,
+   "con estrategia activa": 2359,
+   "ESPERAR": 2321,
+   "fuera de plazo": 3,
+   "señales": 35,
+   "motivos ESPERAR": {
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 1688,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 633
    }
   }
  },
@@ -115,54 +115,55 @@
   "descarga 15m": "4999 velas de Binance",
   "descarga 1h": "4999 velas de Binance",
   "descarga 4h": "4999 velas de Binance",
-  "descarga 1d": "3391 velas de Binance",
+  "descarga 1d": "3392 velas de Binance",
   "5m": {
    "velas": 4999,
    "evaluadas": 3998,
-   "con estrategia activa": 2775,
-   "ESPERAR": 2766,
-   "fuera de plazo": 0,
-   "señales": 9,
+   "con estrategia activa": 2806,
+   "ESPERAR": 2802,
+   "fuera de plazo": 1,
+   "señales": 3,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 1859,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 907
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2035,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 762,
+    "El movimiento típico es demasiado pequeño": 5
    }
   },
   "15m": {
    "velas": 4999,
    "evaluadas": 3998,
-   "con estrategia activa": 2850,
-   "ESPERAR": 2833,
+   "con estrategia activa": 2846,
+   "ESPERAR": 2824,
    "fuera de plazo": 0,
-   "señales": 17,
+   "señales": 22,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2667,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 150,
-    "El movimiento típico es demasiado pequeño": 16
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2416,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 390,
+    "El movimiento típico es demasiado pequeño": 18
    }
   },
   "1h": {
    "velas": 4999,
    "evaluadas": 3998,
-   "con estrategia activa": 2830,
-   "ESPERAR": 2805,
+   "con estrategia activa": 2840,
+   "ESPERAR": 2813,
    "fuera de plazo": 0,
-   "señales": 25,
+   "señales": 27,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2613,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 192
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2631,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 182
    }
   },
   "4h": {
    "velas": 4999,
    "evaluadas": 3399,
-   "con estrategia activa": 2492,
-   "ESPERAR": 2492,
+   "con estrategia activa": 2493,
+   "ESPERAR": 2493,
    "fuera de plazo": 0,
    "señales": 0,
    "motivos ESPERAR": {
-    "Las señales iban en contra de la tendencia del plazo mayor.": 731,
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 1761
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 1763,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 730
    }
   }
  },
@@ -171,54 +172,55 @@
   "descarga 15m": "4999 velas de Binance",
   "descarga 1h": "4999 velas de Binance",
   "descarga 4h": "4999 velas de Binance",
-  "descarga 1d": "3391 velas de Binance",
+  "descarga 1d": "3392 velas de Binance",
   "5m": {
    "velas": 4999,
    "evaluadas": 3998,
-   "con estrategia activa": 2944,
-   "ESPERAR": 2939,
-   "fuera de plazo": 5,
-   "señales": 0,
+   "con estrategia activa": 2858,
+   "ESPERAR": 2839,
+   "fuera de plazo": 10,
+   "señales": 9,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2435,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 504
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2455,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 382,
+    "El movimiento típico es demasiado pequeño": 2
    }
   },
   "15m": {
    "velas": 4999,
    "evaluadas": 3998,
-   "con estrategia activa": 2833,
-   "ESPERAR": 2727,
-   "fuera de plazo": 73,
-   "señales": 33,
+   "con estrategia activa": 2877,
+   "ESPERAR": 2851,
+   "fuera de plazo": 23,
+   "señales": 3,
    "motivos ESPERAR": {
-    "Las señales iban en contra de la tendencia del plazo mayor.": 350,
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2374,
-    "El movimiento típico es demasiado pequeño": 3
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2379,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 471,
+    "El movimiento típico es demasiado pequeño": 1
    }
   },
   "1h": {
    "velas": 4999,
    "evaluadas": 3998,
-   "con estrategia activa": 2899,
-   "ESPERAR": 2899,
+   "con estrategia activa": 2907,
+   "ESPERAR": 2907,
    "fuera de plazo": 0,
    "señales": 0,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2245,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 654
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2292,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 615
    }
   },
   "4h": {
    "velas": 4999,
    "evaluadas": 3399,
-   "con estrategia activa": 2387,
-   "ESPERAR": 2225,
-   "fuera de plazo": 162,
+   "con estrategia activa": 2388,
+   "ESPERAR": 2241,
+   "fuera de plazo": 147,
    "señales": 0,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2151,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 74
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2168,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 73
    }
   }
  },
@@ -227,54 +229,53 @@
   "descarga 15m": "4999 velas de Binance",
   "descarga 1h": "4999 velas de Binance",
   "descarga 4h": "4999 velas de Binance",
-  "descarga 1d": "2301 velas de Binance",
+  "descarga 1d": "2302 velas de Binance",
   "5m": {
    "velas": 4999,
    "evaluadas": 3998,
-   "con estrategia activa": 2910,
-   "ESPERAR": 2879,
-   "fuera de plazo": 31,
+   "con estrategia activa": 2870,
+   "ESPERAR": 2862,
+   "fuera de plazo": 8,
    "señales": 0,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2104,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 766,
-    "El movimiento típico es demasiado pequeño": 9
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2121,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 741
    }
   },
   "15m": {
    "velas": 4999,
    "evaluadas": 3998,
-   "con estrategia activa": 2865,
-   "ESPERAR": 2865,
-   "fuera de plazo": 0,
+   "con estrategia activa": 2857,
+   "ESPERAR": 2851,
+   "fuera de plazo": 6,
    "señales": 0,
    "motivos ESPERAR": {
-    "Las señales iban en contra de la tendencia del plazo mayor.": 628,
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2237
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2251,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 600
    }
   },
   "1h": {
    "velas": 4999,
    "evaluadas": 3998,
-   "con estrategia activa": 2827,
-   "ESPERAR": 2794,
+   "con estrategia activa": 2830,
+   "ESPERAR": 2793,
    "fuera de plazo": 0,
-   "señales": 33,
+   "señales": 37,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2516,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 278
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2555,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 238
    }
   },
   "4h": {
    "velas": 4999,
    "evaluadas": 3399,
-   "con estrategia activa": 2447,
-   "ESPERAR": 2277,
-   "fuera de plazo": 170,
+   "con estrategia activa": 2448,
+   "ESPERAR": 2224,
+   "fuera de plazo": 224,
    "señales": 0,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2201,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 76
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2139,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 85
    }
   }
  },
@@ -283,85 +284,85 @@
   "descarga 15m": "4999 velas de Binance",
   "descarga 1h": "4999 velas de Binance",
   "descarga 4h": "4999 velas de Binance",
-  "descarga 1d": "3131 velas de Binance",
+  "descarga 1d": "3132 velas de Binance",
   "5m": {
    "velas": 4999,
    "evaluadas": 3998,
-   "con estrategia activa": 2794,
-   "ESPERAR": 2768,
-   "fuera de plazo": 21,
+   "con estrategia activa": 2773,
+   "ESPERAR": 2733,
+   "fuera de plazo": 35,
    "señales": 5,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2188,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 575,
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2137,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 591,
     "El movimiento típico es demasiado pequeño": 5
    }
   },
   "15m": {
    "velas": 4999,
    "evaluadas": 3998,
-   "con estrategia activa": 2910,
-   "ESPERAR": 2895,
+   "con estrategia activa": 2918,
+   "ESPERAR": 2904,
    "fuera de plazo": 0,
-   "señales": 15,
+   "señales": 14,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2795,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 100
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2698,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 206
    }
   },
   "1h": {
    "velas": 4999,
    "evaluadas": 3998,
-   "con estrategia activa": 2895,
-   "ESPERAR": 2890,
-   "fuera de plazo": 1,
-   "señales": 4,
+   "con estrategia activa": 2904,
+   "ESPERAR": 2902,
+   "fuera de plazo": 0,
+   "señales": 2,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2266,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 624
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2306,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 596
    }
   },
   "4h": {
    "velas": 4999,
    "evaluadas": 3399,
-   "con estrategia activa": 2449,
-   "ESPERAR": 2447,
+   "con estrategia activa": 2450,
+   "ESPERAR": 2448,
    "fuera de plazo": 2,
    "señales": 0,
    "motivos ESPERAR": {
-    "Las señales iban en contra de la tendencia del plazo mayor.": 235,
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2212
+    "Las señales iban en contra de la tendencia del plazo mayor.": 231,
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2217
    }
   }
  },
  "EUR/JPY": {
-  "descarga 5m": "16753 velas de Yahoo Finance",
-  "descarga 15m": "5586 velas de Yahoo Finance",
-  "descarga 1h": "17272 velas de Yahoo Finance",
-  "descarga 4h": "4455 velas de Yahoo Finance",
-  "descarga 1d": "2604 velas de Yahoo Finance",
+  "descarga 5m": "16941 velas de Yahoo Finance",
+  "descarga 15m": "5648 velas de Yahoo Finance",
+  "descarga 1h": "17263 velas de Yahoo Finance",
+  "descarga 4h": "4452 velas de Yahoo Finance",
+  "descarga 1d": "2601 velas de Yahoo Finance",
   "5m": {
    "velas": 8000,
    "evaluadas": 6999,
-   "con estrategia activa": 4592,
-   "ESPERAR": 4469,
-   "fuera de plazo": 95,
-   "señales": 28,
+   "con estrategia activa": 4650,
+   "ESPERAR": 4533,
+   "fuera de plazo": 97,
+   "señales": 20,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 3901,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 312,
-    "El movimiento típico es demasiado pequeño": 256
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 3894,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 422,
+    "El movimiento típico es demasiado pequeño": 217
    }
   },
   "15m": {
-   "velas": 5586,
-   "evaluadas": 4585,
-   "con estrategia activa": 3246,
-   "ESPERAR": 3184,
+   "velas": 5648,
+   "evaluadas": 4599,
+   "con estrategia activa": 3253,
+   "ESPERAR": 3191,
    "fuera de plazo": 0,
    "señales": 62,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2978,
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2985,
     "Las señales iban en contra de la tendencia del plazo mayor.": 199,
     "El movimiento típico es demasiado pequeño": 7
    }
@@ -369,426 +370,428 @@
   "1h": {
    "velas": 8000,
    "evaluadas": 6999,
-   "con estrategia activa": 4843,
-   "ESPERAR": 4739,
-   "fuera de plazo": 20,
-   "señales": 84,
+   "con estrategia activa": 4846,
+   "ESPERAR": 4746,
+   "fuera de plazo": 18,
+   "señales": 82,
    "motivos ESPERAR": {
-    "Las señales iban en contra de la tendencia del plazo mayor.": 864,
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 3873,
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 3887,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 857,
     "El movimiento típico es demasiado pequeño": 2
    }
   },
   "4h": {
-   "velas": 4455,
+   "velas": 4452,
    "evaluadas": 3399,
-   "con estrategia activa": 2450,
-   "ESPERAR": 2450,
+   "con estrategia activa": 2449,
+   "ESPERAR": 2449,
    "fuera de plazo": 0,
    "señales": 0,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 1708,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 742
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 1698,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 751
    }
   }
  },
  "GBP/USD": {
-  "descarga 5m": "16761 velas de Yahoo Finance",
-  "descarga 15m": "5588 velas de Yahoo Finance",
-  "descarga 1h": "17267 velas de Yahoo Finance",
-  "descarga 4h": "4453 velas de Yahoo Finance",
-  "descarga 1d": "2602 velas de Yahoo Finance",
+  "descarga 5m": "16949 velas de Yahoo Finance",
+  "descarga 15m": "5650 velas de Yahoo Finance",
+  "descarga 1h": "17258 velas de Yahoo Finance",
+  "descarga 4h": "4450 velas de Yahoo Finance",
+  "descarga 1d": "2600 velas de Yahoo Finance",
   "5m": {
    "velas": 8000,
    "evaluadas": 6999,
-   "con estrategia activa": 4649,
-   "ESPERAR": 4649,
+   "con estrategia activa": 4655,
+   "ESPERAR": 4655,
    "fuera de plazo": 0,
    "señales": 0,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 3417,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 1212,
-    "El movimiento típico es demasiado pequeño": 20
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 3412,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 1217,
+    "El movimiento típico es demasiado pequeño": 26
    }
   },
   "15m": {
-   "velas": 5588,
-   "evaluadas": 4587,
-   "con estrategia activa": 3084,
-   "ESPERAR": 3084,
+   "velas": 5650,
+   "evaluadas": 4599,
+   "con estrategia activa": 3099,
+   "ESPERAR": 3099,
    "fuera de plazo": 0,
    "señales": 0,
    "motivos ESPERAR": {
-    "Las señales iban en contra de la tendencia del plazo mayor.": 801,
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2283
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2293,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 806
    }
   },
   "1h": {
    "velas": 8000,
    "evaluadas": 6999,
-   "con estrategia activa": 4850,
-   "ESPERAR": 4812,
-   "fuera de plazo": 38,
-   "señales": 0,
+   "con estrategia activa": 4841,
+   "ESPERAR": 4804,
+   "fuera de plazo": 34,
+   "señales": 3,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 4748,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 63,
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 4745,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 58,
     "El movimiento típico es demasiado pequeño": 1
    }
   },
   "4h": {
-   "velas": 4453,
+   "velas": 4450,
    "evaluadas": 3399,
-   "con estrategia activa": 2364,
-   "ESPERAR": 2362,
+   "con estrategia activa": 2363,
+   "ESPERAR": 2361,
    "fuera de plazo": 2,
    "señales": 0,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2194,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 168
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2189,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 172
    }
   }
  },
  "GBP/JPY": {
-  "descarga 5m": "16760 velas de Yahoo Finance",
-  "descarga 15m": "5589 velas de Yahoo Finance",
-  "descarga 1h": "17206 velas de Yahoo Finance",
-  "descarga 4h": "4437 velas de Yahoo Finance",
-  "descarga 1d": "2604 velas de Yahoo Finance",
+  "descarga 5m": "16948 velas de Yahoo Finance",
+  "descarga 15m": "5651 velas de Yahoo Finance",
+  "descarga 1h": "17197 velas de Yahoo Finance",
+  "descarga 4h": "4434 velas de Yahoo Finance",
+  "descarga 1d": "2601 velas de Yahoo Finance",
   "5m": {
    "velas": 8000,
    "evaluadas": 6999,
-   "con estrategia activa": 4964,
-   "ESPERAR": 4964,
+   "con estrategia activa": 4943,
+   "ESPERAR": 4943,
    "fuera de plazo": 0,
    "señales": 0,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 4831,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 133
+    "Las señales iban en contra de la tendencia del plazo mayor.": 188,
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 4755
    }
   },
   "15m": {
-   "velas": 5589,
-   "evaluadas": 4588,
-   "con estrategia activa": 3143,
-   "ESPERAR": 3118,
+   "velas": 5651,
+   "evaluadas": 4599,
+   "con estrategia activa": 3150,
+   "ESPERAR": 3123,
    "fuera de plazo": 0,
-   "señales": 25,
+   "señales": 27,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2969,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 146,
-    "El movimiento típico es demasiado pequeño": 3
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2970,
+    "El movimiento típico es demasiado pequeño": 3,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 150
    }
   },
   "1h": {
    "velas": 8000,
    "evaluadas": 6999,
    "con estrategia activa": 4857,
-   "ESPERAR": 4694,
-   "fuera de plazo": 143,
-   "señales": 20,
+   "ESPERAR": 4696,
+   "fuera de plazo": 134,
+   "señales": 27,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 3567,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 1120,
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 3624,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 1065,
     "El movimiento típico es demasiado pequeño": 7
    }
   },
   "4h": {
-   "velas": 4437,
+   "velas": 4434,
    "evaluadas": 3399,
-   "con estrategia activa": 2435,
-   "ESPERAR": 2395,
-   "fuera de plazo": 40,
+   "con estrategia activa": 2437,
+   "ESPERAR": 2398,
+   "fuera de plazo": 39,
    "señales": 0,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 1619,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 776
+    "Las señales iban en contra de la tendencia del plazo mayor.": 777,
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 1621
    }
   }
  },
  "AUD/USD": {
-  "descarga 5m": "16776 velas de Yahoo Finance",
-  "descarga 15m": "5597 velas de Yahoo Finance",
-  "descarga 1h": "17332 velas de Yahoo Finance",
-  "descarga 4h": "4462 velas de Yahoo Finance",
-  "descarga 1d": "2603 velas de Yahoo Finance",
+  "descarga 5m": "16964 velas de Yahoo Finance",
+  "descarga 15m": "5659 velas de Yahoo Finance",
+  "descarga 1h": "17323 velas de Yahoo Finance",
+  "descarga 4h": "4459 velas de Yahoo Finance",
+  "descarga 1d": "2600 velas de Yahoo Finance",
   "5m": {
    "velas": 8000,
    "evaluadas": 6999,
-   "con estrategia activa": 4343,
-   "ESPERAR": 4343,
+   "con estrategia activa": 4352,
+   "ESPERAR": 4352,
    "fuera de plazo": 0,
    "señales": 0,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 3976,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 367
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 4064,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 270,
+    "El movimiento típico es demasiado pequeño": 18
    }
   },
   "15m": {
-   "velas": 5597,
-   "evaluadas": 4596,
-   "con estrategia activa": 2907,
-   "ESPERAR": 2890,
+   "velas": 5659,
+   "evaluadas": 4599,
+   "con estrategia activa": 2910,
+   "ESPERAR": 2893,
    "fuera de plazo": 8,
    "señales": 9,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2155,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 733,
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2160,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 731,
     "El movimiento típico es demasiado pequeño": 2
    }
   },
   "1h": {
    "velas": 8000,
    "evaluadas": 6999,
-   "con estrategia activa": 4696,
-   "ESPERAR": 4688,
-   "fuera de plazo": 8,
+   "con estrategia activa": 4702,
+   "ESPERAR": 4693,
+   "fuera de plazo": 9,
    "señales": 0,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 3746,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 942
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 3754,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 939
    }
   },
   "4h": {
-   "velas": 4462,
+   "velas": 4459,
    "evaluadas": 3399,
-   "con estrategia activa": 2444,
-   "ESPERAR": 2444,
+   "con estrategia activa": 2441,
+   "ESPERAR": 2441,
    "fuera de plazo": 0,
    "señales": 0,
    "motivos ESPERAR": {
     "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2365,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 79
+    "Las señales iban en contra de la tendencia del plazo mayor.": 76
    }
   }
  },
  "USD/CAD": {
-  "descarga 5m": "16708 velas de Yahoo Finance",
-  "descarga 15m": "5585 velas de Yahoo Finance",
-  "descarga 1h": "17272 velas de Yahoo Finance",
-  "descarga 4h": "4445 velas de Yahoo Finance",
-  "descarga 1d": "2602 velas de Yahoo Finance",
+  "descarga 5m": "16896 velas de Yahoo Finance",
+  "descarga 15m": "5647 velas de Yahoo Finance",
+  "descarga 1h": "17328 velas de Yahoo Finance",
+  "descarga 4h": "4459 velas de Yahoo Finance",
+  "descarga 1d": "2600 velas de Yahoo Finance",
   "5m": {
    "velas": 8000,
    "evaluadas": 6999,
-   "con estrategia activa": 5347,
-   "ESPERAR": 5345,
+   "con estrategia activa": 4960,
+   "ESPERAR": 4930,
    "fuera de plazo": 0,
-   "señales": 2,
+   "señales": 30,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 4728,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 617
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 4239,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 688,
+    "El movimiento típico es demasiado pequeño": 3
    }
   },
   "15m": {
-   "velas": 5585,
-   "evaluadas": 4584,
-   "con estrategia activa": 3278,
-   "ESPERAR": 3137,
+   "velas": 5647,
+   "evaluadas": 4599,
+   "con estrategia activa": 3301,
+   "ESPERAR": 3160,
    "fuera de plazo": 141,
    "señales": 0,
    "motivos ESPERAR": {
-    "Las señales iban en contra de la tendencia del plazo mayor.": 1264,
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 1847,
-    "El movimiento típico es demasiado pequeño": 26
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 1886,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 1249,
+    "El movimiento típico es demasiado pequeño": 25
    }
   },
   "1h": {
    "velas": 8000,
    "evaluadas": 6999,
-   "con estrategia activa": 4839,
-   "ESPERAR": 4837,
-   "fuera de plazo": 2,
+   "con estrategia activa": 4857,
+   "ESPERAR": 4854,
+   "fuera de plazo": 3,
    "señales": 0,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 3622,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 1214,
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 3650,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 1203,
     "El movimiento típico es demasiado pequeño": 1
    }
   },
   "4h": {
-   "velas": 4445,
+   "velas": 4459,
    "evaluadas": 3399,
-   "con estrategia activa": 2371,
-   "ESPERAR": 2371,
+   "con estrategia activa": 2370,
+   "ESPERAR": 2370,
    "fuera de plazo": 0,
    "señales": 0,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2302,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 69
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2304,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 66
    }
   }
  },
  "USD/CHF": {
-  "descarga 5m": "16693 velas de Yahoo Finance",
-  "descarga 15m": "5572 velas de Yahoo Finance",
-  "descarga 1h": "17203 velas de Yahoo Finance",
-  "descarga 4h": "4454 velas de Yahoo Finance",
-  "descarga 1d": "2603 velas de Yahoo Finance",
+  "descarga 5m": "16881 velas de Yahoo Finance",
+  "descarga 15m": "5634 velas de Yahoo Finance",
+  "descarga 1h": "17130 velas de Yahoo Finance",
+  "descarga 4h": "4435 velas de Yahoo Finance",
+  "descarga 1d": "2600 velas de Yahoo Finance",
   "5m": {
    "velas": 8000,
    "evaluadas": 6999,
-   "con estrategia activa": 4565,
-   "ESPERAR": 4509,
+   "con estrategia activa": 4717,
+   "ESPERAR": 4682,
    "fuera de plazo": 0,
-   "señales": 56,
+   "señales": 35,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 3215,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 1283,
-    "El movimiento típico es demasiado pequeño": 11
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 3183,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 1487,
+    "El movimiento típico es demasiado pequeño": 12
    }
   },
   "15m": {
-   "velas": 5572,
-   "evaluadas": 4571,
-   "con estrategia activa": 3139,
-   "ESPERAR": 3095,
+   "velas": 5634,
+   "evaluadas": 4599,
+   "con estrategia activa": 3128,
+   "ESPERAR": 3081,
    "fuera de plazo": 17,
-   "señales": 27,
+   "señales": 30,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2060,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 1028,
-    "El movimiento típico es demasiado pequeño": 7
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2048,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 1027,
+    "El movimiento típico es demasiado pequeño": 6
    }
   },
   "1h": {
    "velas": 8000,
    "evaluadas": 6999,
-   "con estrategia activa": 4923,
-   "ESPERAR": 4599,
-   "fuera de plazo": 324,
+   "con estrategia activa": 4929,
+   "ESPERAR": 4453,
+   "fuera de plazo": 476,
    "señales": 0,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 4562,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 35,
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 4418,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 33,
     "El movimiento típico es demasiado pequeño": 2
    }
   },
   "4h": {
-   "velas": 4454,
+   "velas": 4435,
    "evaluadas": 3399,
-   "con estrategia activa": 2420,
-   "ESPERAR": 2164,
-   "fuera de plazo": 256,
+   "con estrategia activa": 2415,
+   "ESPERAR": 2125,
+   "fuera de plazo": 290,
    "señales": 0,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 1916,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 247,
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 1884,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 240,
     "Las estrategias fiables se contradicen": 1
    }
   }
  },
  "EUR/GBP": {
-  "descarga 5m": "16765 velas de Yahoo Finance",
-  "descarga 15m": "5591 velas de Yahoo Finance",
-  "descarga 1h": "17287 velas de Yahoo Finance",
-  "descarga 4h": "4456 velas de Yahoo Finance",
-  "descarga 1d": "2603 velas de Yahoo Finance",
+  "descarga 5m": "16954 velas de Yahoo Finance",
+  "descarga 15m": "5654 velas de Yahoo Finance",
+  "descarga 1h": "17215 velas de Yahoo Finance",
+  "descarga 4h": "4436 velas de Yahoo Finance",
+  "descarga 1d": "2601 velas de Yahoo Finance",
   "5m": {
    "velas": 8000,
    "evaluadas": 6999,
-   "con estrategia activa": 4974,
-   "ESPERAR": 4968,
+   "con estrategia activa": 4999,
+   "ESPERAR": 4994,
    "fuera de plazo": 0,
-   "señales": 6,
+   "señales": 5,
    "motivos ESPERAR": {
-    "Las señales iban en contra de la tendencia del plazo mayor.": 557,
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 4107,
-    "El movimiento típico es demasiado pequeño": 304
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 4288,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 392,
+    "El movimiento típico es demasiado pequeño": 314
    }
   },
   "15m": {
-   "velas": 5591,
-   "evaluadas": 4590,
-   "con estrategia activa": 3154,
-   "ESPERAR": 3130,
+   "velas": 5654,
+   "evaluadas": 4599,
+   "con estrategia activa": 3173,
+   "ESPERAR": 3152,
    "fuera de plazo": 0,
-   "señales": 24,
+   "señales": 21,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2234,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 839,
-    "El movimiento típico es demasiado pequeño": 57
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2225,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 865,
+    "El movimiento típico es demasiado pequeño": 62
    }
   },
   "1h": {
    "velas": 8000,
    "evaluadas": 6999,
-   "con estrategia activa": 5010,
-   "ESPERAR": 4953,
-   "fuera de plazo": 33,
-   "señales": 24,
+   "con estrategia activa": 5008,
+   "ESPERAR": 4961,
+   "fuera de plazo": 21,
+   "señales": 26,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 4472,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 474,
-    "El movimiento típico es demasiado pequeño": 7
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 4505,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 451,
+    "El movimiento típico es demasiado pequeño": 5
    }
   },
   "4h": {
-   "velas": 4456,
+   "velas": 4436,
    "evaluadas": 3399,
-   "con estrategia activa": 2431,
-   "ESPERAR": 2150,
-   "fuera de plazo": 281,
+   "con estrategia activa": 2428,
+   "ESPERAR": 2220,
+   "fuera de plazo": 208,
    "señales": 0,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 1965,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 185
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2017,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 203
    }
   }
  },
  "Oro (XAU/USD)": {
-  "descarga 5m": "13336 velas de Yahoo Finance",
-  "descarga 15m": "4459 velas de Yahoo Finance",
-  "descarga 1h": "13739 velas de Yahoo Finance",
-  "descarga 4h": "3720 velas de Yahoo Finance",
-  "descarga 1d": "2515 velas de Yahoo Finance",
+  "descarga 5m": "13463 velas de Yahoo Finance",
+  "descarga 15m": "4501 velas de Yahoo Finance",
+  "descarga 1h": "13732 velas de Yahoo Finance",
+  "descarga 4h": "3718 velas de Yahoo Finance",
+  "descarga 1d": "2514 velas de Yahoo Finance",
   "5m": {
    "velas": 8000,
    "evaluadas": 6999,
-   "con estrategia activa": 4623,
-   "ESPERAR": 4590,
-   "fuera de plazo": 11,
-   "señales": 22,
+   "con estrategia activa": 4643,
+   "ESPERAR": 4624,
+   "fuera de plazo": 0,
+   "señales": 19,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 3411,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 1156,
-    "El movimiento típico es demasiado pequeño": 23
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 3257,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 1348,
+    "El movimiento típico es demasiado pequeño": 19
    }
   },
   "15m": {
-   "velas": 4459,
-   "evaluadas": 3458,
-   "con estrategia activa": 2414,
-   "ESPERAR": 2414,
+   "velas": 4501,
+   "evaluadas": 3500,
+   "con estrategia activa": 2433,
+   "ESPERAR": 2433,
    "fuera de plazo": 0,
    "señales": 0,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2212,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 202
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 2238,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 195
    }
   },
   "1h": {
    "velas": 8000,
    "evaluadas": 6999,
-   "con estrategia activa": 4782,
-   "ESPERAR": 4746,
-   "fuera de plazo": 0,
+   "con estrategia activa": 4788,
+   "ESPERAR": 4750,
+   "fuera de plazo": 2,
    "señales": 36,
    "motivos ESPERAR": {
-    "Las señales iban en contra de la tendencia del plazo mayor.": 1412,
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 3334
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 3324,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 1426
    }
   },
   "4h": {
-   "velas": 3720,
-   "evaluadas": 2719,
-   "con estrategia activa": 1810,
-   "ESPERAR": 1807,
-   "fuera de plazo": 3,
+   "velas": 3718,
+   "evaluadas": 2717,
+   "con estrategia activa": 1809,
+   "ESPERAR": 1805,
+   "fuera de plazo": 4,
    "señales": 0,
    "motivos ESPERAR": {
-    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 1127,
-    "Las señales iban en contra de la tendencia del plazo mayor.": 680
+    "Hay señales, pero ninguna estrategia tiene un historial fiable en este": 1124,
+    "Las señales iban en contra de la tendencia del plazo mayor.": 681
    }
   }
  }

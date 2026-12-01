@@ -1946,7 +1946,7 @@
   "plan_r": 1.5,
   "plan_esperanza": -0.096,
   "coste_r": 0.092,
-  "resultado_r": null,
+  "resultado_r": 1.408,
   "rasgos": {
    "adx": 17.0,
    "volatilidad_pct": 0.28,
@@ -1954,7 +1954,8 @@
    "estructura": 1,
    "rsi": 48.1,
    "tendencia": -1
-  }
+  },
+  "duracion_velas": 15.0
  },
  {
   "id": "GBPUSD=X|1h|2026-11-27T10:00:00+00:00",

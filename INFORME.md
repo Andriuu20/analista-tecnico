@@ -247,7 +247,7 @@ Generado automáticamente. Un patrón solo cuenta si aparece en la primera mitad
 | 25/11 13:00 | Oro (XAU/USD) | 4h | VENDER | 2400 min | supertrend | -5.93 % |
 
 ## Laboratorio en directo — corto plazo (30 min a 4 h)
-**131 señales** del 28/10/2026 al 30/11/2026. Acierto (precio a favor al vencer): **52,7 %** · resultado medio con SL/TP tras costes: **-0.31 R** · no se distingue del azar todavía (z = 0.6).
+**132 señales** del 28/10/2026 al 02/12/2026. Acierto (precio a favor al vencer): **53,0 %** · resultado medio con SL/TP tras costes: **-0.31 R** · no se distingue del azar todavía (z = 0.7).
 
 ### Patrones (encontrados en la primera mitad y comprobados en la segunda)
 Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
@@ -255,7 +255,7 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 ### ¿La confianza sirve? (si funciona, los tramos altos deberían acertar más)
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| <52 % | 88 | 51,1 % | -0.46 R |
+| <52 % | 89 | 51,7 % | -0.46 R |
 | 52-55 % | 36 | 52,8 % | -0.02 R |
 | 55-58 % | 7 | 71,4 % | +0.13 R |
 
@@ -271,20 +271,20 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 | USD/CAD | 6 | 66,7 % | +0.00 R |
 | XRP/USDT | 6 | 50,0 % | -0.67 R |
 | GBP/JPY | 4 | 25,0 % | -1.17 R |
-| SOL/USDT | 3 | 33,3 % | -0.31 R |
+| SOL/USDT | 4 | 50,0 % | -0.31 R |
 | Oro (XAU/USD) | 2 | 100,0 % | +1.23 R |
 
 ### Por temporalidad
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| 5m | 73 | 61,6 % | -0.22 R |
+| 5m | 74 | 62,2 % | -0.22 R |
 | 15m | 43 | 46,5 % | -0.33 R |
 | 1h | 15 | 26,7 % | -0.70 R |
 
 ### Por plazo
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| 1-2 h | 100 | 54,0 % | -0.20 R |
+| 1-2 h | 101 | 54,5 % | -0.20 R |
 | 30-59 min | 20 | 50,0 % | -0.71 R |
 | 2-4 h | 11 | 45,5 % | -0.54 R |
 
@@ -293,7 +293,7 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 |---|---|---|---|
 | soportes | 38 | 65,8 % | -0.22 R |
 | bollinger | 37 | 32,4 % | -0.52 R |
-| estocastico | 19 | 57,9 % | -0.23 R |
+| estocastico | 20 | 60,0 % | -0.23 R |
 | barrida | 14 | 42,9 % | -0.31 R |
 | rsi | 11 | 54,5 % | -0.53 R |
 | fibonacci | 8 | 62,5 % | -0.12 R |
@@ -309,7 +309,7 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 | 00-04 h | 36 | 66,7 % | -0.31 R |
 | 08-12 h | 33 | 54,5 % | -0.15 R |
 | 20-24 h | 20 | 45,0 % | -0.22 R |
-| 04-08 h | 18 | 38,9 % | -0.32 R |
+| 04-08 h | 19 | 42,1 % | -0.32 R |
 | 12-16 h | 12 | 50,0 % | -0.94 R |
 | 16-20 h | 12 | 41,7 % | -0.25 R |
 
@@ -317,13 +317,13 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
 | fuerte (≥25) | 59 | 45,8 % | -0.18 R |
-| lateral (<20) | 41 | 63,4 % | -0.33 R |
+| lateral (<20) | 42 | 64,3 % | -0.33 R |
 | débil (20-25) | 31 | 51,6 % | -0.52 R |
 
 ### Por volatilidad
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| normal | 75 | 50,7 % | -0.42 R |
+| normal | 76 | 51,3 % | -0.42 R |
 | alta | 32 | 50,0 % | -0.38 R |
 | baja | 24 | 62,5 % | +0.13 R |
 
@@ -331,19 +331,19 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
 | a favor | 48 | 56,2 % | -0.31 R |
-| sin tendencia | 47 | 57,4 % | -0.21 R |
+| sin tendencia | 48 | 58,3 % | -0.21 R |
 | en contra | 36 | 41,7 % | -0.43 R |
 
 ### Zona premium/discount
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| a favor (barato al comprar / caro al vender) | 92 | 48,9 % | -0.38 R |
+| a favor (barato al comprar / caro al vender) | 93 | 49,5 % | -0.38 R |
 | en contra | 39 | 61,5 % | -0.13 R |
 
 ### Estructura de mercado
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| en contra | 90 | 48,9 % | -0.33 R |
+| en contra | 91 | 49,5 % | -0.33 R |
 | a favor | 41 | 61,0 % | -0.26 R |
 
 ### Los 10 fallos más grandes (para revisar a mano en el gráfico)

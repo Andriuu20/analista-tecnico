@@ -4878,7 +4878,7 @@
   "plan_r": 3.0,
   "plan_esperanza": -0.238,
   "coste_r": 0.228,
-  "resultado_r": null,
+  "resultado_r": -1.228,
   "rasgos": {
    "adx": 16.5,
    "volatilidad_pct": 0.37,
@@ -4886,6 +4886,7 @@
    "estructura": 1,
    "rsi": 58.2,
    "tendencia": 0
-  }
+  },
+  "duracion_velas": 3.0
  }
 ]

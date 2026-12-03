@@ -2070,5 +2070,41 @@
    "rsi": 45.5,
    "tendencia": -1
   }
+ },
+ {
+  "id": "EURGBP=X|1h|2026-12-03T10:00:00+00:00",
+  "activo": "EUR/GBP",
+  "fuente": "yahoo",
+  "simbolo": "EURGBP=X",
+  "intervalo": "1h",
+  "vela": "2026-12-03T10:00:00+00:00",
+  "entrada": "2026-12-03T11:00:00+00:00",
+  "vencimiento": "2026-12-03T21:00:00+00:00",
+  "accion": "VENDER",
+  "direccion": -1,
+  "horizonte": 10,
+  "confianza": 0.5129,
+  "estrategias": [
+   "bollinger"
+  ],
+  "contexto": 1,
+  "sl": 0.8350201007319858,
+  "tp": 0.8338799122379849,
+  "precio_entrada": 0.8344500064849854,
+  "precio_salida": null,
+  "resultado": "pendiente",
+  "elegida": true,
+  "plan_r": 1.0,
+  "plan_esperanza": -0.198,
+  "coste_r": 0.22,
+  "resultado_r": null,
+  "rasgos": {
+   "adx": 21.4,
+   "volatilidad_pct": 0.68,
+   "zona": "premium",
+   "estructura": 1,
+   "rsi": 56.4,
+   "tendencia": 1
+  }
  }
 ]

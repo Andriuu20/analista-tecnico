@@ -4888,5 +4888,41 @@
    "tendencia": 0
   },
   "duracion_velas": 3.0
+ },
+ {
+  "id": "CHF=X|15m|2026-12-03T08:00:00+00:00",
+  "activo": "USD/CHF",
+  "fuente": "yahoo",
+  "simbolo": "CHF=X",
+  "intervalo": "15m",
+  "vela": "2026-12-03T08:00:00+00:00",
+  "entrada": "2026-12-03T08:15:00+00:00",
+  "vencimiento": "2026-12-03T12:00:00+00:00",
+  "accion": "VENDER",
+  "direccion": -1,
+  "horizonte": 15,
+  "confianza": 0.5326,
+  "estrategias": [
+   "barrida"
+  ],
+  "contexto": -1,
+  "sl": 0.8528175042977341,
+  "tp": 0.8494275549321152,
+  "precio_entrada": 0.8519700169563293,
+  "precio_salida": null,
+  "resultado": "pendiente",
+  "elegida": true,
+  "plan_r": 3.0,
+  "plan_esperanza": -0.361,
+  "coste_r": 0.151,
+  "resultado_r": null,
+  "rasgos": {
+   "adx": 33.3,
+   "volatilidad_pct": 0.53,
+   "zona": "premium",
+   "estructura": -1,
+   "rsi": 61.4,
+   "tendencia": -1
+  }
  }
 ]

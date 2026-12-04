@@ -2144,5 +2144,41 @@
    "rsi": 61.4,
    "tendencia": -1
   }
+ },
+ {
+  "id": "CHF=X|4h|2026-12-04T04:00:00+00:00",
+  "activo": "USD/CHF",
+  "fuente": "yahoo",
+  "simbolo": "CHF=X",
+  "intervalo": "4h",
+  "vela": "2026-12-04T04:00:00+00:00",
+  "entrada": "2026-12-04T08:00:00+00:00",
+  "vencimiento": "2026-12-07T16:00:00+00:00",
+  "accion": "VENDER",
+  "direccion": -1,
+  "horizonte": 20,
+  "confianza": 0.5254,
+  "estrategias": [
+   "estocastico"
+  ],
+  "contexto": -1,
+  "sl": 0.8565783252025739,
+  "tp": 0.8465575054727352,
+  "precio_entrada": 0.8525699973106384,
+  "precio_salida": null,
+  "resultado": "pendiente",
+  "elegida": true,
+  "plan_r": 1.5,
+  "plan_esperanza": -0.169,
+  "coste_r": 0.032,
+  "resultado_r": null,
+  "rasgos": {
+   "adx": 29.8,
+   "volatilidad_pct": 0.89,
+   "zona": "premium",
+   "estructura": 1,
+   "rsi": 66.9,
+   "tendencia": -1
+  }
  }
 ]

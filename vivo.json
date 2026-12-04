@@ -4909,13 +4909,13 @@
   "sl": 0.8528175042977341,
   "tp": 0.8494275549321152,
   "precio_entrada": 0.8519700169563293,
-  "precio_salida": null,
-  "resultado": "pendiente",
+  "precio_salida": 0.8481799960136414,
+  "resultado": "acierto",
   "elegida": true,
   "plan_r": 3.0,
   "plan_esperanza": -0.361,
   "coste_r": 0.151,
-  "resultado_r": null,
+  "resultado_r": 2.849,
   "rasgos": {
    "adx": 33.3,
    "volatilidad_pct": 0.53,
@@ -4923,7 +4923,8 @@
    "estructura": -1,
    "rsi": 61.4,
    "tendencia": -1
-  }
+  },
+  "duracion_velas": 6.0
  },
  {
   "id": "EURJPY=X|15m|2026-12-03T10:00:00+00:00",
@@ -4951,7 +4952,7 @@
   "plan_r": 3.0,
   "plan_esperanza": 0.006,
   "coste_r": 0.138,
-  "resultado_r": null,
+  "resultado_r": -1.138,
   "rasgos": {
    "adx": 38.1,
    "volatilidad_pct": 0.91,
@@ -4959,6 +4960,7 @@
    "estructura": -1,
    "rsi": 39.2,
    "tendencia": -1
-  }
+  },
+  "duracion_velas": 8.0
  }
 ]

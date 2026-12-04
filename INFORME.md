@@ -355,7 +355,7 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 | 19/11 09:35 | BTC/USDT | 5m | VENDER | 100 min | fibonacci | -0.34 % |
 
 ## Laboratorio en directo — medio plazo (más de 4 h a 5 días)
-**57 señales** del 28/10/2026 al 03/12/2026. Acierto (precio a favor al vencer): **42,1 %** · resultado medio con SL/TP tras costes: **-0.19 R** · no se distingue del azar todavía (z = -1.2).
+**58 señales** del 28/10/2026 al 04/12/2026. Acierto (precio a favor al vencer): **43,1 %** · resultado medio con SL/TP tras costes: **-0.19 R** · no se distingue del azar todavía (z = -1.1).
 
 ### Patrones (encontrados en la primera mitad y comprobados en la segunda)
 Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
@@ -363,7 +363,7 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 ### ¿La confianza sirve? (si funciona, los tramos altos deberían acertar más)
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| <52 % | 30 | 43,3 % | -0.12 R |
+| <52 % | 31 | 45,2 % | -0.12 R |
 | 52-55 % | 27 | 40,7 % | -0.26 R |
 
 ### Por mercado
@@ -372,7 +372,7 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 | SOL/USDT | 19 | 47,4 % | -0.07 R |
 | USD/CHF | 18 | 44,4 % | +0.17 R |
 | ETH/USDT | 7 | 14,3 % | -1.02 R |
-| EUR/GBP | 6 | 50,0 % | -0.75 R |
+| EUR/GBP | 7 | 57,1 % | -0.75 R |
 | GBP/JPY | 4 | 25,0 % | -0.56 R |
 | GBP/USD | 2 | 100,0 % | +1.40 R |
 | XRP/USDT | 1 | 0,0 % | -1.06 R |
@@ -381,21 +381,21 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
 | 4h | 41 | 41,5 % | -0.20 R |
-| 1h | 10 | 50,0 % | -0.34 R |
+| 1h | 11 | 54,5 % | -0.34 R |
 | 15m | 6 | 33,3 % | +0.11 R |
 
 ### Por plazo
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
 | 2-5 días | 29 | 37,9 % | -0.26 R |
-| 4-12 h | 17 | 41,2 % | -0.39 R |
+| 4-12 h | 18 | 44,4 % | -0.39 R |
 | 1-2 días | 6 | 66,7 % | +0.76 R |
 | 12-24 h | 5 | 40,0 % | -0.09 R |
 
 ### Por estrategia
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| bollinger | 28 | 42,9 % | -0.26 R |
+| bollinger | 29 | 44,8 % | -0.26 R |
 | estocastico | 22 | 45,5 % | -0.12 R |
 | soportes | 7 | 28,6 % | -0.23 R |
 | barrida | 4 | 75,0 % | +0.19 R |
@@ -405,7 +405,7 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
 | 12-16 h | 12 | 33,3 % | -0.53 R |
-| 08-12 h | 10 | 60,0 % | +0.34 R |
+| 08-12 h | 11 | 63,6 % | +0.34 R |
 | 20-24 h | 10 | 50,0 % | +0.22 R |
 | 00-04 h | 9 | 22,2 % | -1.06 R |
 | 16-20 h | 9 | 44,4 % | -0.06 R |
@@ -415,13 +415,13 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
 | fuerte (≥25) | 39 | 41,0 % | -0.23 R |
-| lateral (<20) | 9 | 66,7 % | +0.28 R |
+| lateral (<20) | 10 | 70,0 % | +0.28 R |
 | débil (20-25) | 9 | 22,2 % | -0.46 R |
 
 ### Por volatilidad
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| normal | 41 | 36,6 % | -0.09 R |
+| normal | 42 | 38,1 % | -0.09 R |
 | alta | 12 | 41,7 % | -0.79 R |
 | baja | 4 | 100,0 % | +0.56 R |
 
@@ -430,18 +430,18 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 |---|---|---|---|
 | sin tendencia | 33 | 24,2 % | -0.60 R |
 | en contra | 13 | 69,2 % | +0.32 R |
-| a favor | 11 | 63,6 % | +0.76 R |
+| a favor | 12 | 66,7 % | +0.76 R |
 
 ### Zona premium/discount
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| a favor (barato al comprar / caro al vender) | 50 | 36,0 % | -0.39 R |
+| a favor (barato al comprar / caro al vender) | 51 | 37,3 % | -0.39 R |
 | en contra | 4 | 75,0 % | +0.92 R |
 
 ### Estructura de mercado
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| en contra | 47 | 38,3 % | -0.30 R |
+| en contra | 48 | 39,6 % | -0.30 R |
 | a favor | 10 | 60,0 % | +0.39 R |
 
 ### Los 10 fallos más grandes (para revisar a mano en el gráfico)

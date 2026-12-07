@@ -241,7 +241,7 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 | 19/01 09:00 | ETH/USDT | 4h | COMPRAR | 3600 min | bollinger | -7.50 % |
 
 ## Laboratorio en directo — corto plazo (30 min a 4 h)
-**139 señales** del 28/10/2026 al 07/12/2026. Acierto (precio a favor al vencer): **53,2 %** · resultado medio con SL/TP tras costes: **-0.29 R** · no se distingue del azar todavía (z = 0.8).
+**140 señales** del 28/10/2026 al 07/12/2026. Acierto (precio a favor al vencer): **53,6 %** · resultado medio con SL/TP tras costes: **-0.29 R** · no se distingue del azar todavía (z = 0.8).
 
 ### Patrones (encontrados en la primera mitad y comprobados en la segunda)
 Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
@@ -249,14 +249,14 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 ### ¿La confianza sirve? (si funciona, los tramos altos deberían acertar más)
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| <52 % | 91 | 51,6 % | -0.46 R |
+| <52 % | 92 | 52,2 % | -0.46 R |
 | 52-55 % | 40 | 55,0 % | +0.04 R |
 | 55-58 % | 8 | 62,5 % | -0.03 R |
 
 ### Por mercado
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| EUR/JPY | 32 | 43,8 % | -0.55 R |
+| EUR/JPY | 33 | 45,5 % | -0.55 R |
 | USD/JPY | 29 | 69,0 % | -0.04 R |
 | BTC/USDT | 25 | 44,0 % | -0.30 R |
 | USD/CHF | 15 | 53,3 % | -0.02 R |
@@ -272,20 +272,20 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
 | 5m | 77 | 59,7 % | -0.23 R |
-| 15m | 47 | 51,1 % | -0.26 R |
+| 15m | 48 | 52,1 % | -0.26 R |
 | 1h | 15 | 26,7 % | -0.70 R |
 
 ### Por plazo
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
 | 1-2 h | 105 | 54,3 % | -0.20 R |
-| 30-59 min | 22 | 50,0 % | -0.75 R |
+| 30-59 min | 23 | 52,2 % | -0.75 R |
 | 2-4 h | 12 | 50,0 % | -0.26 R |
 
 ### Por estrategia
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| bollinger | 39 | 33,3 % | -0.55 R |
+| bollinger | 40 | 35,0 % | -0.55 R |
 | soportes | 38 | 65,8 % | -0.22 R |
 | estocastico | 21 | 57,1 % | -0.20 R |
 | barrida | 17 | 47,1 % | -0.16 R |
@@ -301,7 +301,7 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
 | 00-04 h | 38 | 65,8 % | -0.26 R |
-| 08-12 h | 36 | 55,6 % | -0.12 R |
+| 08-12 h | 37 | 56,8 % | -0.12 R |
 | 20-24 h | 21 | 42,9 % | -0.27 R |
 | 04-08 h | 19 | 42,1 % | -0.37 R |
 | 12-16 h | 13 | 53,8 % | -0.81 R |
@@ -311,13 +311,13 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
 | fuerte (≥25) | 61 | 47,5 % | -0.15 R |
-| lateral (<20) | 45 | 62,2 % | -0.39 R |
+| lateral (<20) | 46 | 63,0 % | -0.39 R |
 | débil (20-25) | 33 | 51,5 % | -0.43 R |
 
 ### Por volatilidad
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| normal | 79 | 51,9 % | -0.40 R |
+| normal | 80 | 52,5 % | -0.40 R |
 | alta | 34 | 52,9 % | -0.37 R |
 | baja | 26 | 57,7 % | +0.13 R |
 
@@ -325,20 +325,20 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
 | a favor | 51 | 54,9 % | -0.35 R |
-| sin tendencia | 49 | 57,1 % | -0.20 R |
+| sin tendencia | 50 | 58,0 % | -0.20 R |
 | en contra | 39 | 46,2 % | -0.34 R |
 
 ### Zona premium/discount
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
 | a favor (barato al comprar / caro al vender) | 98 | 49,0 % | -0.37 R |
-| en contra | 41 | 63,4 % | -0.11 R |
+| en contra | 42 | 64,3 % | -0.11 R |
 
 ### Estructura de mercado
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
 | en contra | 95 | 49,5 % | -0.35 R |
-| a favor | 44 | 61,4 % | -0.15 R |
+| a favor | 45 | 62,2 % | -0.15 R |
 
 ### Los 10 fallos más grandes (para revisar a mano en el gráfico)
 | Fecha (España) | Mercado | Velas | Acción | Plazo | Estrategias | Movimiento |

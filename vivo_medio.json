@@ -2133,8 +2133,8 @@
   "sl": 0.852122589186646,
   "tp": 0.8422661062541346,
   "precio_entrada": 0.8481799960136414,
-  "precio_salida": null,
-  "resultado": "pendiente",
+  "precio_salida": 0.8555700182914734,
+  "resultado": "fallo",
   "elegida": true,
   "plan_r": 1.5,
   "plan_esperanza": -0.156,
@@ -2400,6 +2400,42 @@
    "estructura": 1,
    "rsi": 59.1,
    "tendencia": 1
+  }
+ },
+ {
+  "id": "CHF=X|4h|2026-12-08T16:00:00+00:00",
+  "activo": "USD/CHF",
+  "fuente": "yahoo",
+  "simbolo": "CHF=X",
+  "intervalo": "4h",
+  "vela": "2026-12-08T16:00:00+00:00",
+  "entrada": "2026-12-08T20:00:00+00:00",
+  "vencimiento": "2026-12-12T04:00:00+00:00",
+  "accion": "VENDER",
+  "direccion": -1,
+  "horizonte": 20,
+  "confianza": 0.5212,
+  "estrategias": [
+   "estocastico"
+  ],
+  "contexto": -1,
+  "sl": 0.8590762181983783,
+  "tp": 0.8503107184311159,
+  "precio_entrada": 0.8555700182914734,
+  "precio_salida": null,
+  "resultado": "pendiente",
+  "elegida": true,
+  "plan_r": 1.5,
+  "plan_esperanza": -0.163,
+  "coste_r": 0.037,
+  "resultado_r": null,
+  "rasgos": {
+   "adx": 16.4,
+   "volatilidad_pct": 0.66,
+   "zona": "premium",
+   "estructura": 1,
+   "rsi": 64.9,
+   "tendencia": -1
   }
  }
 ]

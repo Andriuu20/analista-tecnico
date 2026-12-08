@@ -2063,7 +2063,7 @@
   "plan_r": 3.0,
   "plan_esperanza": -0.202,
   "coste_r": 0.028,
-  "resultado_r": null,
+  "resultado_r": -1.028,
   "rasgos": {
    "adx": 14.9,
    "volatilidad_pct": 0.01,
@@ -2071,7 +2071,8 @@
    "estructura": 1,
    "rsi": 45.5,
    "tendencia": -1
-  }
+  },
+  "duracion_velas": 23.0
  },
  {
   "id": "EURGBP=X|1h|2026-12-03T10:00:00+00:00",
@@ -2099,7 +2100,7 @@
   "plan_r": 1.0,
   "plan_esperanza": -0.198,
   "coste_r": 0.22,
-  "resultado_r": null,
+  "resultado_r": 0.78,
   "rasgos": {
    "adx": 21.4,
    "volatilidad_pct": 0.68,
@@ -2107,7 +2108,8 @@
    "estructura": 1,
    "rsi": 56.4,
    "tendencia": 1
-  }
+  },
+  "duracion_velas": 2.0
  },
  {
   "id": "CHF=X|4h|2026-12-03T08:00:00+00:00",
@@ -2237,8 +2239,8 @@
   "sl": 208.87479990939832,
   "tp": 208.53718739528918,
   "precio_entrada": 208.70599365234375,
-  "precio_salida": null,
-  "resultado": "pendiente",
+  "precio_salida": 208.23899841308594,
+  "resultado": "acierto",
   "elegida": true,
   "plan_r": 1.0,
   "plan_esperanza": -0.174,
@@ -2273,8 +2275,8 @@
   "sl": 208.87430706483053,
   "tp": 208.53969440001322,
   "precio_entrada": 208.70700073242188,
-  "precio_salida": null,
-  "resultado": "pendiente",
+  "precio_salida": 208.41400146484375,
+  "resultado": "acierto",
   "elegida": true,
   "plan_r": 1.0,
   "plan_esperanza": -0.174,
@@ -2309,8 +2311,8 @@
   "sl": 53.444591467313565,
   "tp": 70.8662255980593,
   "precio_entrada": 57.8,
-  "precio_salida": null,
-  "resultado": "pendiente",
+  "precio_salida": 59.55,
+  "resultado": "acierto",
   "elegida": true,
   "plan_r": 3.0,
   "plan_esperanza": -0.169,

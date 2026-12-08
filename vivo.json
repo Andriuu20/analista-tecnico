@@ -5137,7 +5137,7 @@
   "plan_r": 3.0,
   "plan_esperanza": -0.188,
   "coste_r": 0.14,
-  "resultado_r": null,
+  "resultado_r": -1.14,
   "rasgos": {
    "adx": 14.5,
    "volatilidad_pct": 0.52,
@@ -5145,7 +5145,8 @@
    "estructura": 1,
    "rsi": 43.5,
    "tendencia": 1
-  }
+  },
+  "duracion_velas": 30.0
  },
  {
   "id": "GBPJPY=X|15m|2026-12-07T07:30:00+00:00",
@@ -5173,7 +5174,7 @@
   "plan_r": 2.0,
   "plan_esperanza": 0.048,
   "coste_r": 0.213,
-  "resultado_r": null,
+  "resultado_r": -1.213,
   "rasgos": {
    "adx": 11.1,
    "volatilidad_pct": 0.04,
@@ -5181,7 +5182,8 @@
    "estructura": 1,
    "rsi": 48.5,
    "tendencia": 0
-  }
+  },
+  "duracion_velas": 9.0
  },
  {
   "id": "EURJPY=X|15m|2026-12-07T08:00:00+00:00",
@@ -5209,7 +5211,7 @@
   "plan_r": 3.0,
   "plan_esperanza": -0.099,
   "coste_r": 0.117,
-  "resultado_r": null,
+  "resultado_r": 0.794,
   "rasgos": {
    "adx": 14.6,
    "volatilidad_pct": 0.37,
@@ -5217,7 +5219,8 @@
    "estructura": 1,
    "rsi": 57.7,
    "tendencia": 0
-  }
+  },
+  "duracion_velas": 50.0
  },
  {
   "id": "BTCUSDT|5m|2026-12-07T09:15:00+00:00",
@@ -5245,7 +5248,7 @@
   "plan_r": 1.0,
   "plan_esperanza": -0.221,
   "coste_r": 0.088,
-  "resultado_r": null,
+  "resultado_r": 0.912,
   "rasgos": {
    "adx": 40.1,
    "volatilidad_pct": 0.33,
@@ -5253,7 +5256,8 @@
    "estructura": 1,
    "rsi": 62.5,
    "tendencia": -1
-  }
+  },
+  "duracion_velas": 3.0
  },
  {
   "id": "XRPUSDT|5m|2026-12-07T11:45:00+00:00",
@@ -5275,13 +5279,13 @@
   "sl": 0.797380552142527,
   "tp": 0.8090583435724189,
   "precio_entrada": 0.8003,
-  "precio_salida": null,
-  "resultado": "pendiente",
+  "precio_salida": 0.7891,
+  "resultado": "fallo",
   "elegida": true,
   "plan_r": 3.0,
   "plan_esperanza": 0.109,
   "coste_r": 0.219,
-  "resultado_r": null,
+  "resultado_r": -1.219,
   "rasgos": {
    "adx": 21.0,
    "volatilidad_pct": 0.89,
@@ -5289,6 +5293,7 @@
    "estructura": -1,
    "rsi": 43.0,
    "tendencia": 1
-  }
+  },
+  "duracion_velas": 3.0
  }
 ]

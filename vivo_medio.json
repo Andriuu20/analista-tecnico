@@ -1880,7 +1880,7 @@
   "plan_r": 1.5,
   "plan_esperanza": -0.183,
   "coste_r": 0.03,
-  "resultado_r": null,
+  "resultado_r": 1.47,
   "rasgos": {
    "adx": 29.7,
    "volatilidad_pct": 0.94,
@@ -1888,7 +1888,8 @@
    "estructura": -1,
    "rsi": 29.9,
    "tendencia": 1
-  }
+  },
+  "duracion_velas": 11.0
  },
  {
   "id": "CHF=X|4h|2026-11-25T20:00:00+00:00",

@@ -1917,7 +1917,7 @@
   "plan_r": 1.5,
   "plan_esperanza": 0.056,
   "coste_r": 0.032,
-  "resultado_r": null,
+  "resultado_r": 1.468,
   "rasgos": {
    "adx": 31.1,
    "volatilidad_pct": 0.88,
@@ -1925,7 +1925,8 @@
    "estructura": -1,
    "rsi": 30.1,
    "tendencia": 1
-  }
+  },
+  "duracion_velas": 10.0
  },
  {
   "id": "GBPUSD=X|1h|2026-11-26T11:00:00+00:00",
@@ -2210,7 +2211,7 @@
   "plan_r": 1.0,
   "plan_esperanza": -0.205,
   "coste_r": 0.199,
-  "resultado_r": null,
+  "resultado_r": 0.801,
   "rasgos": {
    "adx": 19.2,
    "volatilidad_pct": 0.71,
@@ -2218,7 +2219,8 @@
    "estructura": 1,
    "rsi": 55.6,
    "tendencia": 1
-  }
+  },
+  "duracion_velas": 2.0
  },
  {
   "id": "GBPJPY=X|1h|2026-12-04T20:00:00+00:00",
@@ -2361,6 +2363,42 @@
    "zona": "discount",
    "estructura": -1,
    "rsi": 42.5,
+   "tendencia": 1
+  }
+ },
+ {
+  "id": "GBPUSD=X|1h|2026-12-08T17:00:00+00:00",
+  "activo": "GBP/USD",
+  "fuente": "yahoo",
+  "simbolo": "GBPUSD=X",
+  "intervalo": "1h",
+  "vela": "2026-12-08T17:00:00+00:00",
+  "entrada": "2026-12-08T18:00:00+00:00",
+  "vencimiento": "2026-12-09T14:00:00+00:00",
+  "accion": "VENDER",
+  "direccion": -1,
+  "horizonte": 20,
+  "confianza": 0.503,
+  "estrategias": [
+   "barrida"
+  ],
+  "contexto": 1,
+  "sl": 1.3028244477868822,
+  "tp": 1.2981766011773428,
+  "precio_entrada": 1.3009653091430664,
+  "precio_salida": null,
+  "resultado": "pendiente",
+  "elegida": true,
+  "plan_r": 1.5,
+  "plan_esperanza": -0.039,
+  "coste_r": 0.084,
+  "resultado_r": null,
+  "rasgos": {
+   "adx": 22.5,
+   "volatilidad_pct": 0.7,
+   "zona": "premium",
+   "estructura": 1,
+   "rsi": 59.1,
    "tendencia": 1
   }
  }

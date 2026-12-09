@@ -2169,8 +2169,8 @@
   "sl": 0.8565783252025739,
   "tp": 0.8465575054727352,
   "precio_entrada": 0.8525699973106384,
-  "precio_salida": null,
-  "resultado": "pendiente",
+  "precio_salida": 0.8536900281906128,
+  "resultado": "fallo",
   "elegida": true,
   "plan_r": 1.5,
   "plan_esperanza": -0.169,
@@ -2358,7 +2358,7 @@
   "plan_r": 1.0,
   "plan_esperanza": -0.169,
   "coste_r": 0.101,
-  "resultado_r": null,
+  "resultado_r": 0.899,
   "rasgos": {
    "adx": 11.5,
    "volatilidad_pct": 0.21,
@@ -2366,7 +2366,8 @@
    "estructura": -1,
    "rsi": 42.5,
    "tendencia": 1
-  }
+  },
+  "duracion_velas": 13.0
  },
  {
   "id": "GBPUSD=X|1h|2026-12-08T17:00:00+00:00",
@@ -2388,8 +2389,8 @@
   "sl": 1.3028244477868822,
   "tp": 1.2981766011773428,
   "precio_entrada": 1.3009653091430664,
-  "precio_salida": null,
-  "resultado": "pendiente",
+  "precio_salida": 1.305397868156433,
+  "resultado": "fallo",
   "elegida": true,
   "plan_r": 1.5,
   "plan_esperanza": -0.039,
@@ -2460,8 +2461,8 @@
   "sl": 209.2939687615156,
   "tp": 208.68402806465627,
   "precio_entrada": 208.98899841308594,
-  "precio_salida": null,
-  "resultado": "pendiente",
+  "precio_salida": 210.32899475097656,
+  "resultado": "fallo",
   "elegida": true,
   "plan_r": 1.0,
   "plan_esperanza": -0.163,
@@ -2473,6 +2474,42 @@
    "zona": "premium",
    "estructura": 1,
    "rsi": 57.4,
+   "tendencia": 1
+  }
+ },
+ {
+  "id": "GBPJPY=X|4h|2026-12-09T16:00:00+00:00",
+  "activo": "GBP/JPY",
+  "fuente": "yahoo",
+  "simbolo": "GBPJPY=X",
+  "intervalo": "4h",
+  "vela": "2026-12-09T16:00:00+00:00",
+  "entrada": "2026-12-09T20:00:00+00:00",
+  "vencimiento": "2026-12-10T08:00:00+00:00",
+  "accion": "VENDER",
+  "direccion": -1,
+  "horizonte": 3,
+  "confianza": 0.5158,
+  "estrategias": [
+   "bollinger"
+  ],
+  "contexto": 1,
+  "sl": 210.97938906482042,
+  "tp": 209.54059994885145,
+  "precio_entrada": 210.25999450683594,
+  "precio_salida": null,
+  "resultado": "pendiente",
+  "elegida": true,
+  "plan_r": 1.0,
+  "plan_esperanza": 0.034,
+  "coste_r": 0.058,
+  "resultado_r": null,
+  "rasgos": {
+   "adx": 19.0,
+   "volatilidad_pct": 0.29,
+   "zona": "premium",
+   "estructura": 1,
+   "rsi": 72.2,
    "tendencia": 1
   }
  }

@@ -2248,7 +2248,7 @@
   "plan_r": 1.0,
   "plan_esperanza": -0.174,
   "coste_r": 0.247,
-  "resultado_r": null,
+  "resultado_r": -1.247,
   "rasgos": {
    "adx": 17.5,
    "volatilidad_pct": 0.54,
@@ -2256,7 +2256,8 @@
    "estructura": 1,
    "rsi": 54.7,
    "tendencia": 1
-  }
+  },
+  "duracion_velas": 4.0
  },
  {
   "id": "GBPJPY=X|1h|2026-12-04T21:00:00+00:00",
@@ -2284,7 +2285,7 @@
   "plan_r": 1.0,
   "plan_esperanza": -0.174,
   "coste_r": 0.249,
-  "resultado_r": null,
+  "resultado_r": -1.249,
   "rasgos": {
    "adx": 17.4,
    "volatilidad_pct": 0.48,
@@ -2292,7 +2293,8 @@
    "estructura": 1,
    "rsi": 54.8,
    "tendencia": 1
-  }
+  },
+  "duracion_velas": 3.0
  },
  {
   "id": "SOLUSDT|4h|2026-12-05T04:00:00+00:00",

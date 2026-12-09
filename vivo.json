@@ -5431,7 +5431,7 @@
   "plan_r": 3.0,
   "plan_esperanza": -0.375,
   "coste_r": 0.177,
-  "resultado_r": null,
+  "resultado_r": -1.177,
   "rasgos": {
    "adx": 16.5,
    "volatilidad_pct": 0.21,
@@ -5439,7 +5439,8 @@
    "estructura": 1,
    "rsi": 43.3,
    "tendencia": 1
-  }
+  },
+  "duracion_velas": 4.0
  },
  {
   "id": "GC=F|4h|2026-12-09T16:00:00+00:00",
@@ -5475,6 +5476,42 @@
    "estructura": 1,
    "rsi": 58.7,
    "tendencia": 1
+  }
+ },
+ {
+  "id": "XRPUSDT|5m|2026-12-09T21:00:00+00:00",
+  "activo": "XRP/USDT",
+  "fuente": "binance",
+  "simbolo": "XRPUSDT",
+  "intervalo": "5m",
+  "vela": "2026-12-09T21:00:00+00:00",
+  "entrada": "2026-12-09T21:05:00+00:00",
+  "vencimiento": "2026-12-09T21:55:00+00:00",
+  "accion": "VENDER",
+  "direccion": -1,
+  "horizonte": 10,
+  "confianza": 0.5118,
+  "estrategias": [
+   "bollinger"
+  ],
+  "contexto": 0,
+  "sl": 0.8197439187858946,
+  "tp": 0.7927682436423161,
+  "precio_entrada": 0.813,
+  "precio_salida": null,
+  "resultado": "pendiente",
+  "elegida": true,
+  "plan_r": 3.0,
+  "plan_esperanza": -0.173,
+  "coste_r": 0.096,
+  "resultado_r": null,
+  "rasgos": {
+   "adx": 19.6,
+   "volatilidad_pct": 0.98,
+   "zona": "premium",
+   "estructura": 1,
+   "rsi": 61.2,
+   "tendencia": 0
   }
  }
 ]

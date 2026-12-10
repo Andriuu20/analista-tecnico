@@ -5504,7 +5504,7 @@
   "plan_r": 3.0,
   "plan_esperanza": -0.173,
   "coste_r": 0.096,
-  "resultado_r": null,
+  "resultado_r": 0.689,
   "rasgos": {
    "adx": 19.6,
    "volatilidad_pct": 0.98,
@@ -5512,7 +5512,8 @@
    "estructura": 1,
    "rsi": 61.2,
    "tendencia": 0
-  }
+  },
+  "duracion_velas": 50.0
  },
  {
   "id": "EURGBP=X|15m|2026-12-09T22:15:00+00:00",
@@ -5534,8 +5535,8 @@
   "sl": 0.8353825402882566,
   "tp": 0.833897511896802,
   "precio_entrada": 0.8346400260925293,
-  "precio_salida": null,
-  "resultado": "pendiente",
+  "precio_salida": 0.8346199989318848,
+  "resultado": "acierto",
   "elegida": true,
   "plan_r": 1.0,
   "plan_esperanza": -0.289,

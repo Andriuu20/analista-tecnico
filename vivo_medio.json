@@ -2395,7 +2395,7 @@
   "plan_r": 1.5,
   "plan_esperanza": -0.039,
   "coste_r": 0.084,
-  "resultado_r": null,
+  "resultado_r": -1.084,
   "rasgos": {
    "adx": 22.5,
    "volatilidad_pct": 0.7,
@@ -2403,7 +2403,8 @@
    "estructura": 1,
    "rsi": 59.1,
    "tendencia": 1
-  }
+  },
+  "duracion_velas": 15.0
  },
  {
   "id": "CHF=X|4h|2026-12-08T16:00:00+00:00",
@@ -2467,7 +2468,7 @@
   "plan_r": 1.0,
   "plan_esperanza": -0.163,
   "coste_r": 0.137,
-  "resultado_r": null,
+  "resultado_r": -1.137,
   "rasgos": {
    "adx": 29.5,
    "volatilidad_pct": 0.03,
@@ -2475,7 +2476,8 @@
    "estructura": 1,
    "rsi": 57.4,
    "tendencia": 1
-  }
+  },
+  "duracion_velas": 2.0
  },
  {
   "id": "GBPJPY=X|4h|2026-12-09T16:00:00+00:00",
@@ -2511,6 +2513,42 @@
    "estructura": 1,
    "rsi": 72.2,
    "tendencia": 1
+  }
+ },
+ {
+  "id": "GBPJPY=X|1h|2026-12-11T08:00:00+00:00",
+  "activo": "GBP/JPY",
+  "fuente": "yahoo",
+  "simbolo": "GBPJPY=X",
+  "intervalo": "1h",
+  "vela": "2026-12-11T08:00:00+00:00",
+  "entrada": "2026-12-11T09:00:00+00:00",
+  "vencimiento": "2026-12-12T05:00:00+00:00",
+  "accion": "COMPRAR",
+  "direccion": 1,
+  "horizonte": 20,
+  "confianza": 0.5059,
+  "estrategias": [
+   "soportes"
+  ],
+  "contexto": 0,
+  "sl": 208.048290330112,
+  "tp": 209.66969673043488,
+  "precio_entrada": 208.85899353027344,
+  "precio_salida": null,
+  "resultado": "pendiente",
+  "elegida": true,
+  "plan_r": 1.0,
+  "plan_esperanza": -0.159,
+  "coste_r": 0.052,
+  "resultado_r": null,
+  "rasgos": {
+   "adx": 49.2,
+   "volatilidad_pct": 0.83,
+   "zona": "discount",
+   "estructura": -1,
+   "rsi": 46.7,
+   "tendencia": 0
   }
  }
 ]

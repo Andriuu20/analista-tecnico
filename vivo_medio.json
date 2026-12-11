@@ -2550,5 +2550,41 @@
    "rsi": 46.7,
    "tendencia": 0
   }
+ },
+ {
+  "id": "GBPJPY=X|1h|2026-12-11T09:00:00+00:00",
+  "activo": "GBP/JPY",
+  "fuente": "yahoo",
+  "simbolo": "GBPJPY=X",
+  "intervalo": "1h",
+  "vela": "2026-12-11T09:00:00+00:00",
+  "entrada": "2026-12-11T10:00:00+00:00",
+  "vencimiento": "2026-12-12T06:00:00+00:00",
+  "accion": "COMPRAR",
+  "direccion": 1,
+  "horizonte": 20,
+  "confianza": 0.5059,
+  "estrategias": [
+   "soportes"
+  ],
+  "contexto": 0,
+  "sl": 208.04784068076526,
+  "tp": 209.91016713173474,
+  "precio_entrada": 208.97900390625,
+  "precio_salida": null,
+  "resultado": "pendiente",
+  "elegida": true,
+  "plan_r": 1.0,
+  "plan_esperanza": -0.159,
+  "coste_r": 0.045,
+  "resultado_r": null,
+  "rasgos": {
+   "adx": 47.2,
+   "volatilidad_pct": 0.86,
+   "zona": "discount",
+   "estructura": -1,
+   "rsi": 50.4,
+   "tendencia": 0
+  }
  }
 ]

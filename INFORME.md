@@ -239,7 +239,7 @@ Generado automáticamente. Un patrón solo cuenta si aparece en la primera mitad
 | 30/06 02:00 | SOL/USDT | 4h | VENDER | 3600 min | bollinger+estocastico | -8.99 % |
 
 ## Laboratorio en directo — corto plazo (30 min a 4 h)
-**152 señales** del 28/10/2026 al 11/12/2026. Acierto (precio a favor al vencer): **52,6 %** · resultado medio con SL/TP tras costes: **-0.27 R** · no se distingue del azar todavía (z = 0.6).
+**153 señales** del 28/10/2026 al 12/12/2026. Acierto (precio a favor al vencer): **52,9 %** · resultado medio con SL/TP tras costes: **-0.27 R** · no se distingue del azar todavía (z = 0.7).
 
 ### Patrones (encontrados en la primera mitad y comprobados en la segunda)
 Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
@@ -247,7 +247,7 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 ### ¿La confianza sirve? (si funciona, los tramos altos deberían acertar más)
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| <52 % | 99 | 51,5 % | -0.41 R |
+| <52 % | 100 | 52,0 % | -0.42 R |
 | 52-55 % | 43 | 55,8 % | +0.06 R |
 | 55-58 % | 10 | 50,0 % | -0.27 R |
 
@@ -258,7 +258,7 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 | USD/JPY | 29 | 69,0 % | -0.04 R |
 | BTC/USDT | 26 | 46,2 % | -0.25 R |
 | USD/CHF | 16 | 50,0 % | -0.16 R |
-| XRP/USDT | 12 | 33,3 % | -0.43 R |
+| XRP/USDT | 13 | 38,5 % | -0.49 R |
 | EUR/GBP | 8 | 62,5 % | -0.15 R |
 | GBP/JPY | 7 | 57,1 % | -0.67 R |
 | ETH/USDT | 6 | 66,7 % | -0.31 R |
@@ -270,7 +270,7 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
 | 5m | 82 | 58,5 % | -0.19 R |
-| 15m | 52 | 53,8 % | -0.25 R |
+| 15m | 53 | 54,7 % | -0.27 R |
 | 1h | 15 | 26,7 % | -0.70 R |
 | 4h | 3 | 0,0 % | — |
 
@@ -279,15 +279,15 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 |---|---|---|---|
 | 1-2 h | 113 | 54,9 % | -0.19 R |
 | 30-59 min | 24 | 50,0 % | -0.63 R |
-| 2-4 h | 15 | 40,0 % | -0.26 R |
+| 2-4 h | 16 | 43,8 % | -0.33 R |
 
 ### Por estrategia
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
 | bollinger | 42 | 35,7 % | -0.46 R |
 | soportes | 41 | 61,0 % | -0.22 R |
+| barrida | 22 | 45,5 % | -0.26 R |
 | estocastico | 22 | 59,1 % | -0.15 R |
-| barrida | 21 | 42,9 % | -0.22 R |
 | fibonacci | 11 | 72,7 % | -0.09 R |
 | rsi | 11 | 54,5 % | -0.53 R |
 | order_block | 4 | 75,0 % | +0.32 R |
@@ -299,7 +299,7 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 ### Por franja horaria (hora de España)
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| 08-12 h | 41 | 58,5 % | -0.06 R |
+| 08-12 h | 42 | 59,5 % | -0.08 R |
 | 00-04 h | 39 | 66,7 % | -0.26 R |
 | 20-24 h | 25 | 40,0 % | -0.22 R |
 | 04-08 h | 20 | 40,0 % | -0.37 R |
@@ -311,32 +311,32 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 |---|---|---|---|
 | fuerte (≥25) | 63 | 49,2 % | -0.11 R |
 | lateral (<20) | 54 | 59,3 % | -0.33 R |
-| débil (20-25) | 35 | 48,6 % | -0.45 R |
+| débil (20-25) | 36 | 50,0 % | -0.47 R |
 
 ### Por volatilidad
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
 | normal | 85 | 50,6 % | -0.39 R |
 | alta | 39 | 51,3 % | -0.31 R |
-| baja | 28 | 60,7 % | +0.17 R |
+| baja | 29 | 62,1 % | +0.13 R |
 
 ### A favor o en contra de la tendencia del plazo mayor
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| a favor | 59 | 50,8 % | -0.33 R |
+| a favor | 60 | 51,7 % | -0.34 R |
 | sin tendencia | 52 | 57,7 % | -0.18 R |
 | en contra | 41 | 48,8 % | -0.29 R |
 
 ### Zona premium/discount
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| a favor (barato al comprar / caro al vender) | 106 | 48,1 % | -0.33 R |
+| a favor (barato al comprar / caro al vender) | 107 | 48,6 % | -0.33 R |
 | en contra | 46 | 63,0 % | -0.12 R |
 
 ### Estructura de mercado
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| en contra | 103 | 47,6 % | -0.34 R |
+| en contra | 104 | 48,1 % | -0.34 R |
 | a favor | 49 | 63,3 % | -0.12 R |
 
 ### Los 10 fallos más grandes (para revisar a mano en el gráfico)

@@ -2322,7 +2322,7 @@
   "plan_r": 3.0,
   "plan_esperanza": -0.169,
   "coste_r": 0.011,
-  "resultado_r": null,
+  "resultado_r": -1.011,
   "rasgos": {
    "adx": 40.1,
    "volatilidad_pct": 1.0,
@@ -2330,7 +2330,8 @@
    "estructura": -1,
    "rsi": 28.6,
    "tendencia": -1
-  }
+  },
+  "duracion_velas": 2.0
  },
  {
   "id": "GBPJPY=X|1h|2026-12-07T09:00:00+00:00",

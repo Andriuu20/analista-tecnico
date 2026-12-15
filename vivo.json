@@ -5726,7 +5726,7 @@
   "plan_r": 3.0,
   "plan_esperanza": -0.365,
   "coste_r": 0.187,
-  "resultado_r": null,
+  "resultado_r": -1.187,
   "rasgos": {
    "adx": 17.0,
    "volatilidad_pct": 0.12,
@@ -5734,7 +5734,8 @@
    "estructura": 1,
    "rsi": 59.5,
    "tendencia": -1
-  }
+  },
+  "duracion_velas": 2.0
  },
  {
   "id": "SOLUSDT|5m|2026-12-14T09:05:00+00:00",
@@ -5762,7 +5763,7 @@
   "plan_r": 3.0,
   "plan_esperanza": -0.24,
   "coste_r": 0.191,
-  "resultado_r": null,
+  "resultado_r": -1.191,
   "rasgos": {
    "adx": 25.6,
    "volatilidad_pct": 0.91,
@@ -5770,7 +5771,8 @@
    "estructura": -1,
    "rsi": 33.4,
    "tendencia": -1
-  }
+  },
+  "duracion_velas": 31.0
  },
  {
   "id": "SOLUSDT|5m|2026-12-14T11:35:00+00:00",
@@ -5798,7 +5800,7 @@
   "plan_r": 3.0,
   "plan_esperanza": -0.295,
   "coste_r": 0.229,
-  "resultado_r": null,
+  "resultado_r": -1.229,
   "rasgos": {
    "adx": 18.8,
    "volatilidad_pct": 0.61,
@@ -5806,7 +5808,8 @@
    "estructura": -1,
    "rsi": 54.4,
    "tendencia": 1
-  }
+  },
+  "duracion_velas": 26.0
  },
  {
   "id": "GBPJPY=X|15m|2026-12-14T11:45:00+00:00",
@@ -5828,13 +5831,13 @@
   "sl": 208.78147620507113,
   "tp": 207.75403367384212,
   "precio_entrada": 208.43899536132812,
-  "precio_salida": null,
-  "resultado": "pendiente",
+  "precio_salida": 208.43800354003906,
+  "resultado": "acierto",
   "elegida": true,
   "plan_r": 2.0,
   "plan_esperanza": -0.362,
   "coste_r": 0.122,
-  "resultado_r": null,
+  "resultado_r": 1.878,
   "rasgos": {
    "adx": 13.7,
    "volatilidad_pct": 0.62,
@@ -5842,6 +5845,7 @@
    "estructura": 1,
    "rsi": 41.5,
    "tendencia": 1
-  }
+  },
+  "duracion_velas": 22.0
  }
 ]

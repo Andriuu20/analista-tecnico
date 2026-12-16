@@ -5948,13 +5948,50 @@
   "plan_r": 3.0,
   "plan_esperanza": -0.503,
   "coste_r": 0.153,
-  "resultado_r": null,
+  "resultado_r": 0.473,
   "rasgos": {
    "adx": 23.7,
    "volatilidad_pct": 0.71,
    "zona": "discount",
    "estructura": -1,
    "rsi": 26.4,
+   "tendencia": -1
+  },
+  "duracion_velas": 50.0
+ },
+ {
+  "id": "GBPJPY=X|15m|2026-12-16T16:45:00+00:00",
+  "activo": "GBP/JPY",
+  "fuente": "yahoo",
+  "simbolo": "GBPJPY=X",
+  "intervalo": "15m",
+  "vela": "2026-12-16T16:45:00+00:00",
+  "entrada": "2026-12-16T17:00:00+00:00",
+  "vencimiento": "2026-12-16T18:15:00+00:00",
+  "accion": "COMPRAR",
+  "direccion": 1,
+  "horizonte": 5,
+  "confianza": 0.5102,
+  "estrategias": [
+   "fibonacci"
+  ],
+  "contexto": -1,
+  "sl": 206.35826029334135,
+  "tp": 207.21249552659856,
+  "precio_entrada": 206.64300537109375,
+  "precio_salida": null,
+  "resultado": "pendiente",
+  "elegida": true,
+  "plan_r": 2.0,
+  "plan_esperanza": -0.338,
+  "coste_r": 0.145,
+  "resultado_r": null,
+  "rasgos": {
+   "adx": 36.3,
+   "volatilidad_pct": 0.74,
+   "zona": "discount",
+   "estructura": -1,
+   "rsi": 44.1,
    "tendencia": -1
   }
  }

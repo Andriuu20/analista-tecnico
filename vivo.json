@@ -5868,13 +5868,13 @@
   "sl": 207.953577488201,
   "tp": 207.2258406290667,
   "precio_entrada": 207.71099853515625,
-  "precio_salida": null,
-  "resultado": "pendiente",
+  "precio_salida": 207.781005859375,
+  "resultado": "fallo",
   "elegida": true,
   "plan_r": 2.0,
   "plan_esperanza": -0.396,
   "coste_r": 0.171,
-  "resultado_r": null,
+  "resultado_r": -1.171,
   "rasgos": {
    "adx": 14.0,
    "volatilidad_pct": 0.45,
@@ -5882,7 +5882,8 @@
    "estructura": 1,
    "rsi": 48.4,
    "tendencia": 1
-  }
+  },
+  "duracion_velas": 4.0
  },
  {
   "id": "GBPJPY=X|15m|2026-12-15T14:00:00+00:00",
@@ -5904,13 +5905,13 @@
   "sl": 207.95336235755448,
   "tp": 207.2382642985629,
   "precio_entrada": 207.71499633789062,
-  "precio_salida": null,
-  "resultado": "pendiente",
+  "precio_salida": 207.8990020751953,
+  "resultado": "fallo",
   "elegida": true,
   "plan_r": 2.0,
   "plan_esperanza": -0.396,
   "coste_r": 0.174,
-  "resultado_r": null,
+  "resultado_r": -1.174,
   "rasgos": {
    "adx": 13.6,
    "volatilidad_pct": 0.42,
@@ -5918,6 +5919,7 @@
    "estructura": 1,
    "rsi": 48.6,
    "tendencia": 1
-  }
+  },
+  "duracion_velas": 2.0
  }
 ]

@@ -2701,5 +2701,41 @@
    "rsi": 77.5,
    "tendencia": -1
   }
+ },
+ {
+  "id": "EURJPY=X|15m|2026-12-17T02:30:00+00:00",
+  "activo": "EUR/JPY",
+  "fuente": "yahoo",
+  "simbolo": "EURJPY=X",
+  "intervalo": "15m",
+  "vela": "2026-12-17T02:30:00+00:00",
+  "entrada": "2026-12-17T02:45:00+00:00",
+  "vencimiento": "2026-12-17T07:45:00+00:00",
+  "accion": "COMPRAR",
+  "direccion": 1,
+  "horizonte": 20,
+  "confianza": 0.5081,
+  "estrategias": [
+   "ruptura"
+  ],
+  "contexto": -1,
+  "sl": 173.06363437148343,
+  "tp": 173.55311544023724,
+  "precio_entrada": 173.18600463867188,
+  "precio_salida": null,
+  "resultado": "pendiente",
+  "elegida": true,
+  "plan_r": 3.0,
+  "plan_esperanza": 0.204,
+  "coste_r": 0.212,
+  "resultado_r": null,
+  "rasgos": {
+   "adx": 27.2,
+   "volatilidad_pct": 0.14,
+   "zona": "premium",
+   "estructura": 1,
+   "rsi": 62.9,
+   "tendencia": -1
+  }
  }
 ]

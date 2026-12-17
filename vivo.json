@@ -6096,7 +6096,7 @@
   "plan_r": 1.5,
   "plan_esperanza": -0.3,
   "coste_r": 0.153,
-  "resultado_r": null,
+  "resultado_r": -1.153,
   "rasgos": {
    "adx": 46.2,
    "volatilidad_pct": 0.37,
@@ -6104,7 +6104,8 @@
    "estructura": 1,
    "rsi": 71.9,
    "tendencia": 1
-  }
+  },
+  "duracion_velas": 2.0
  },
  {
   "id": "XRPUSDT|15m|2026-12-17T07:15:00+00:00",
@@ -6132,7 +6133,7 @@
   "plan_r": 1.5,
   "plan_esperanza": -0.3,
   "coste_r": 0.146,
-  "resultado_r": null,
+  "resultado_r": -1.146,
   "rasgos": {
    "adx": 52.9,
    "volatilidad_pct": 0.43,
@@ -6140,7 +6141,8 @@
    "estructura": 1,
    "rsi": 80.9,
    "tendencia": 1
-  }
+  },
+  "duracion_velas": 13.0
  },
  {
   "id": "XRPUSDT|15m|2026-12-17T08:15:00+00:00",
@@ -6168,7 +6170,7 @@
   "plan_r": 1.5,
   "plan_esperanza": -0.3,
   "coste_r": 0.149,
-  "resultado_r": null,
+  "resultado_r": -1.149,
   "rasgos": {
    "adx": 56.8,
    "volatilidad_pct": 0.42,
@@ -6176,7 +6178,8 @@
    "estructura": 1,
    "rsi": 77.1,
    "tendencia": 0
-  }
+  },
+  "duracion_velas": 9.0
  },
  {
   "id": "XRPUSDT|15m|2026-12-17T08:45:00+00:00",
@@ -6204,7 +6207,7 @@
   "plan_r": 1.5,
   "plan_esperanza": -0.3,
   "coste_r": 0.147,
-  "resultado_r": null,
+  "resultado_r": -1.147,
   "rasgos": {
    "adx": 56.2,
    "volatilidad_pct": 0.42,
@@ -6212,7 +6215,8 @@
    "estructura": 1,
    "rsi": 68.1,
    "tendencia": 0
-  }
+  },
+  "duracion_velas": 3.0
  },
  {
   "id": "XRPUSDT|15m|2026-12-17T12:30:00+00:00",
@@ -6306,8 +6310,8 @@
   "sl": 206.83464717067955,
   "tp": 205.69868661567216,
   "precio_entrada": 206.45599365234375,
-  "precio_salida": null,
-  "resultado": "pendiente",
+  "precio_salida": 206.2949981689453,
+  "resultado": "acierto",
   "elegida": true,
   "plan_r": 2.0,
   "plan_esperanza": -0.376,

@@ -2737,5 +2737,41 @@
    "rsi": 62.9,
    "tendencia": -1
   }
+ },
+ {
+  "id": "JPY=X|15m|2026-12-17T14:00:00+00:00",
+  "activo": "USD/JPY",
+  "fuente": "yahoo",
+  "simbolo": "JPY=X",
+  "intervalo": "15m",
+  "vela": "2026-12-17T14:00:00+00:00",
+  "entrada": "2026-12-17T14:15:00+00:00",
+  "vencimiento": "2026-12-17T19:15:00+00:00",
+  "accion": "COMPRAR",
+  "direccion": 1,
+  "horizonte": 20,
+  "confianza": 0.5168,
+  "estrategias": [
+   "rsi"
+  ],
+  "contexto": 0,
+  "sl": 161.0259741441264,
+  "tp": 162.57008782152707,
+  "precio_entrada": 161.41200256347656,
+  "precio_salida": null,
+  "resultado": "pendiente",
+  "elegida": true,
+  "plan_r": 3.0,
+  "plan_esperanza": 0.205,
+  "coste_r": 0.05,
+  "resultado_r": null,
+  "rasgos": {
+   "adx": 53.1,
+   "volatilidad_pct": 1.0,
+   "zona": "discount",
+   "estructura": -1,
+   "rsi": 35.3,
+   "tendencia": 0
+  }
  }
 ]

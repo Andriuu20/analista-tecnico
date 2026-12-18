@@ -6244,7 +6244,7 @@
   "plan_r": 1.5,
   "plan_esperanza": -0.308,
   "coste_r": 0.125,
-  "resultado_r": null,
+  "resultado_r": 1.375,
   "rasgos": {
    "adx": 58.7,
    "volatilidad_pct": 0.56,
@@ -6252,7 +6252,8 @@
    "estructura": 1,
    "rsi": 70.4,
    "tendencia": 0
-  }
+  },
+  "duracion_velas": 7.0
  },
  {
   "id": "XRPUSDT|15m|2026-12-17T13:30:00+00:00",

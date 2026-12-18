@@ -238,7 +238,7 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 | 25/08 06:00 | SOL/USDT | 4h | VENDER | 3600 min | estocastico | -9.14 % |
 
 ## Laboratorio en directo — corto plazo (30 min a 4 h)
-**171 señales** del 28/10/2026 al 17/12/2026. Acierto (precio a favor al vencer): **52,0 %** · resultado medio con SL/TP tras costes: **-0.29 R** · no se distingue del azar todavía (z = 0.5).
+**171 señales** del 28/10/2026 al 17/12/2026. Acierto (precio a favor al vencer): **52,0 %** · resultado medio con SL/TP tras costes: **-0.28 R** · no se distingue del azar todavía (z = 0.5).
 
 ### Patrones (encontrados en la primera mitad y comprobados en la segunda)
 Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
@@ -246,7 +246,7 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 ### ¿La confianza sirve? (si funciona, los tramos altos deberían acertar más)
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| <52 % | 115 | 50,4 % | -0.40 R |
+| <52 % | 115 | 50,4 % | -0.39 R |
 | 52-55 % | 46 | 56,5 % | -0.02 R |
 | 55-58 % | 10 | 50,0 % | -0.27 R |
 
@@ -256,7 +256,7 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 | EUR/JPY | 33 | 45,5 % | -0.51 R |
 | USD/JPY | 29 | 69,0 % | -0.04 R |
 | BTC/USDT | 26 | 46,2 % | -0.25 R |
-| XRP/USDT | 20 | 30,0 % | -0.57 R |
+| XRP/USDT | 20 | 30,0 % | -0.47 R |
 | USD/CHF | 17 | 47,1 % | -0.22 R |
 | GBP/JPY | 13 | 53,8 % | -0.62 R |
 | EUR/GBP | 8 | 62,5 % | -0.15 R |
@@ -269,7 +269,7 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
 | 5m | 86 | 60,5 % | -0.17 R |
-| 15m | 67 | 49,3 % | -0.35 R |
+| 15m | 67 | 49,3 % | -0.32 R |
 | 1h | 15 | 26,7 % | -0.70 R |
 | 4h | 3 | 0,0 % | — |
 
@@ -278,7 +278,7 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 |---|---|---|---|
 | 1-2 h | 120 | 54,2 % | -0.21 R |
 | 30-59 min | 28 | 57,1 % | -0.51 R |
-| 2-4 h | 23 | 34,8 % | -0.46 R |
+| 2-4 h | 23 | 34,8 % | -0.36 R |
 
 ### Por estrategia
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
@@ -286,7 +286,7 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 | bollinger | 42 | 35,7 % | -0.46 R |
 | soportes | 41 | 61,0 % | -0.22 R |
 | barrida | 28 | 50,0 % | -0.26 R |
-| estocastico | 28 | 50,0 % | -0.24 R |
+| estocastico | 28 | 50,0 % | -0.18 R |
 | fibonacci | 17 | 64,7 % | -0.23 R |
 | rsi | 11 | 54,5 % | -0.53 R |
 | order_block | 4 | 75,0 % | +0.32 R |
@@ -302,20 +302,20 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 | 00-04 h | 40 | 67,5 % | -0.19 R |
 | 20-24 h | 25 | 40,0 % | -0.22 R |
 | 04-08 h | 21 | 38,1 % | -0.41 R |
-| 12-16 h | 20 | 45,0 % | -0.64 R |
+| 12-16 h | 20 | 45,0 % | -0.54 R |
 | 16-20 h | 17 | 41,2 % | -0.43 R |
 
 ### Por fuerza de la tendencia (ADX)
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| fuerte (≥25) | 73 | 47,9 % | -0.20 R |
+| fuerte (≥25) | 73 | 47,9 % | -0.17 R |
 | lateral (<20) | 61 | 57,4 % | -0.31 R |
 | débil (20-25) | 37 | 51,4 % | -0.44 R |
 
 ### Por volatilidad
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| normal | 99 | 48,5 % | -0.42 R |
+| normal | 99 | 48,5 % | -0.40 R |
 | alta | 41 | 53,7 % | -0.33 R |
 | baja | 31 | 61,3 % | +0.17 R |
 
@@ -323,7 +323,7 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
 | a favor | 68 | 51,5 % | -0.39 R |
-| sin tendencia | 58 | 53,4 % | -0.15 R |
+| sin tendencia | 58 | 53,4 % | -0.13 R |
 | en contra | 45 | 51,1 % | -0.33 R |
 
 ### Zona premium/discount
@@ -335,7 +335,7 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 ### Estructura de mercado
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| en contra | 118 | 47,5 % | -0.34 R |
+| en contra | 118 | 47,5 % | -0.32 R |
 | a favor | 53 | 62,3 % | -0.18 R |
 
 ### Los 10 fallos más grandes (para revisar a mano en el gráfico)

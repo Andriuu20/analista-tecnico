@@ -2883,5 +2883,77 @@
    "rsi": 53.2,
    "tendencia": 1
   }
+ },
+ {
+  "id": "JPY=X|15m|2026-12-18T14:45:00+00:00",
+  "activo": "USD/JPY",
+  "fuente": "yahoo",
+  "simbolo": "JPY=X",
+  "intervalo": "15m",
+  "vela": "2026-12-18T14:45:00+00:00",
+  "entrada": "2026-12-18T15:00:00+00:00",
+  "vencimiento": "2026-12-18T20:00:00+00:00",
+  "accion": "VENDER",
+  "direccion": -1,
+  "horizonte": 20,
+  "confianza": 0.5056,
+  "estrategias": [
+   "rsi"
+  ],
+  "contexto": 0,
+  "sl": 161.83083815712953,
+  "tp": 161.23948015751768,
+  "precio_entrada": 161.68299865722656,
+  "precio_salida": null,
+  "resultado": "pendiente",
+  "elegida": true,
+  "plan_r": 3.0,
+  "plan_esperanza": 0.118,
+  "coste_r": 0.131,
+  "resultado_r": null,
+  "rasgos": {
+   "adx": 34.4,
+   "volatilidad_pct": 0.83,
+   "zona": "premium",
+   "estructura": 1,
+   "rsi": 65.1,
+   "tendencia": 0
+  }
+ },
+ {
+  "id": "GBPJPY=X|1h|2026-12-18T14:00:00+00:00",
+  "activo": "GBP/JPY",
+  "fuente": "yahoo",
+  "simbolo": "GBPJPY=X",
+  "intervalo": "1h",
+  "vela": "2026-12-18T14:00:00+00:00",
+  "entrada": "2026-12-18T15:00:00+00:00",
+  "vencimiento": "2026-12-19T11:00:00+00:00",
+  "accion": "VENDER",
+  "direccion": -1,
+  "horizonte": 20,
+  "confianza": 0.5038,
+  "estrategias": [
+   "soportes"
+  ],
+  "contexto": 1,
+  "sl": 206.76970646323574,
+  "tp": 206.2682879215299,
+  "precio_entrada": 206.5189971923828,
+  "precio_salida": null,
+  "resultado": "pendiente",
+  "elegida": true,
+  "plan_r": 1.0,
+  "plan_esperanza": -0.153,
+  "coste_r": 0.165,
+  "resultado_r": null,
+  "rasgos": {
+   "adx": 26.4,
+   "volatilidad_pct": 0.96,
+   "zona": "premium",
+   "estructura": 1,
+   "rsi": 50.4,
+   "tendencia": 1
+  }
  }
 ]

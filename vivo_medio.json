@@ -2774,5 +2774,41 @@
    "rsi": 35.3,
    "tendencia": 0
   }
+ },
+ {
+  "id": "SOLUSDT|4h|2026-12-17T20:00:00+00:00",
+  "activo": "SOL/USDT",
+  "fuente": "binance",
+  "simbolo": "SOLUSDT",
+  "intervalo": "4h",
+  "vela": "2026-12-17T20:00:00+00:00",
+  "entrada": "2026-12-18T00:00:00+00:00",
+  "vencimiento": "2026-12-20T12:00:00+00:00",
+  "accion": "VENDER",
+  "direccion": -1,
+  "horizonte": 15,
+  "confianza": 0.5262,
+  "estrategias": [
+   "estocastico"
+  ],
+  "contexto": 1,
+  "sl": 58.850017352154346,
+  "tp": 47.88994794353695,
+  "precio_entrada": 56.11,
+  "precio_salida": null,
+  "resultado": "pendiente",
+  "elegida": true,
+  "plan_r": 3.0,
+  "plan_esperanza": -0.137,
+  "coste_r": 0.016,
+  "resultado_r": null,
+  "rasgos": {
+   "adx": 24.6,
+   "volatilidad_pct": 0.1,
+   "zona": "premium",
+   "estructura": -1,
+   "rsi": 48.6,
+   "tendencia": 1
+  }
  }
 ]

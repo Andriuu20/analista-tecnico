@@ -3027,5 +3027,41 @@
    "rsi": 63.8,
    "tendencia": 1
   }
+ },
+ {
+  "id": "XRPUSDT|4h|2026-12-19T16:00:00+00:00",
+  "activo": "XRP/USDT",
+  "fuente": "binance",
+  "simbolo": "XRPUSDT",
+  "intervalo": "4h",
+  "vela": "2026-12-19T16:00:00+00:00",
+  "entrada": "2026-12-19T20:00:00+00:00",
+  "vencimiento": "2026-12-20T16:00:00+00:00",
+  "accion": "VENDER",
+  "direccion": -1,
+  "horizonte": 5,
+  "confianza": 0.5093,
+  "estrategias": [
+   "estocastico"
+  ],
+  "contexto": 1,
+  "sl": 0.8122160230508786,
+  "tp": 0.7241519110109383,
+  "precio_entrada": 0.7901999950408936,
+  "precio_salida": null,
+  "resultado": "pendiente",
+  "elegida": true,
+  "plan_r": 3.0,
+  "plan_esperanza": -0.05,
+  "coste_r": 0.029,
+  "resultado_r": null,
+  "rasgos": {
+   "adx": 33.3,
+   "volatilidad_pct": 0.05,
+   "zona": "premium",
+   "estructura": 1,
+   "rsi": 60.3,
+   "tendencia": 1
+  }
  }
 ]

@@ -5396,7 +5396,7 @@
   "plan_r": 3.0,
   "plan_esperanza": -0.258,
   "coste_r": 0.02,
-  "resultado_r": null,
+  "resultado_r": -1.02,
   "rasgos": {
    "adx": 18.9,
    "volatilidad_pct": 0.68,
@@ -5404,7 +5404,8 @@
    "estructura": 1,
    "rsi": 55.7,
    "tendencia": 1
-  }
+  },
+  "duracion_velas": 4.0
  },
  {
   "id": "CHF=X|15m|2026-12-09T08:15:00+00:00",
@@ -6387,8 +6388,8 @@
   "sl": 3742.221991366534,
   "tp": 3473.734416525398,
   "precio_entrada": 3675.10009765625,
-  "precio_salida": null,
-  "resultado": "pendiente",
+  "precio_salida": 3668.39990234375,
+  "resultado": "acierto",
   "elegida": true,
   "plan_r": 3.0,
   "plan_esperanza": -0.263,
@@ -6400,6 +6401,78 @@
    "zona": "discount",
    "estructura": -1,
    "rsi": 45.2,
+   "tendencia": 1
+  }
+ },
+ {
+  "id": "CHF=X|5m|2026-12-21T08:10:00+00:00",
+  "activo": "USD/CHF",
+  "fuente": "yahoo",
+  "simbolo": "CHF=X",
+  "intervalo": "5m",
+  "vela": "2026-12-21T08:10:00+00:00",
+  "entrada": "2026-12-21T08:15:00+00:00",
+  "vencimiento": "2026-12-21T09:30:00+00:00",
+  "accion": "VENDER",
+  "direccion": -1,
+  "horizonte": 15,
+  "confianza": 0.5083,
+  "estrategias": [
+   "bollinger"
+  ],
+  "contexto": 0,
+  "sl": 0.8694662995197677,
+  "tp": 0.8683936648509598,
+  "precio_entrada": 0.8689299821853638,
+  "precio_salida": null,
+  "resultado": "pendiente",
+  "elegida": true,
+  "plan_r": 1.0,
+  "plan_esperanza": -0.44,
+  "coste_r": 0.243,
+  "resultado_r": null,
+  "rasgos": {
+   "adx": 28.6,
+   "volatilidad_pct": 0.56,
+   "zona": "premium",
+   "estructura": 1,
+   "rsi": 71.4,
+   "tendencia": 0
+  }
+ },
+ {
+  "id": "GC=F|4h|2026-12-21T04:00:00+00:00",
+  "activo": "Oro (XAU/USD)",
+  "fuente": "yahoo",
+  "simbolo": "GC=F",
+  "intervalo": "4h",
+  "vela": "2026-12-21T04:00:00+00:00",
+  "entrada": "2026-12-21T08:00:00+00:00",
+  "vencimiento": "2026-12-21T12:00:00+00:00",
+  "accion": "VENDER",
+  "direccion": -1,
+  "horizonte": 1,
+  "confianza": 0.5015,
+  "estrategias": [
+   "soportes"
+  ],
+  "contexto": 1,
+  "sl": 3742.161141467027,
+  "tp": 3447.1161849739187,
+  "precio_entrada": 3668.39990234375,
+  "precio_salida": null,
+  "resultado": "pendiente",
+  "elegida": true,
+  "plan_r": 3.0,
+  "plan_esperanza": -0.265,
+  "coste_r": 0.015,
+  "resultado_r": null,
+  "rasgos": {
+   "adx": 13.6,
+   "volatilidad_pct": 0.23,
+   "zona": "discount",
+   "estructura": -1,
+   "rsi": 43.8,
    "tendencia": 1
   }
  }

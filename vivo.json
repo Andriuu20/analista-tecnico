@@ -6366,5 +6366,41 @@
    "tendencia": -1
   },
   "duracion_velas": 4.0
+ },
+ {
+  "id": "GC=F|4h|2026-12-21T00:00:00+00:00",
+  "activo": "Oro (XAU/USD)",
+  "fuente": "yahoo",
+  "simbolo": "GC=F",
+  "intervalo": "4h",
+  "vela": "2026-12-21T00:00:00+00:00",
+  "entrada": "2026-12-21T04:00:00+00:00",
+  "vencimiento": "2026-12-21T08:00:00+00:00",
+  "accion": "VENDER",
+  "direccion": -1,
+  "horizonte": 1,
+  "confianza": 0.5007,
+  "estrategias": [
+   "soportes"
+  ],
+  "contexto": 1,
+  "sl": 3742.221991366534,
+  "tp": 3473.734416525398,
+  "precio_entrada": 3675.10009765625,
+  "precio_salida": null,
+  "resultado": "pendiente",
+  "elegida": true,
+  "plan_r": 3.0,
+  "plan_esperanza": -0.263,
+  "coste_r": 0.016,
+  "resultado_r": null,
+  "rasgos": {
+   "adx": 13.0,
+   "volatilidad_pct": 0.27,
+   "zona": "discount",
+   "estructura": -1,
+   "rsi": 45.2,
+   "tendencia": 1
+  }
  }
 ]

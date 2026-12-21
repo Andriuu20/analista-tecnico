@@ -237,7 +237,7 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 | 20/08 14:00 | SOL/USDT | 4h | VENDER | 3600 min | bollinger | -7.25 % |
 
 ## Laboratorio en directo — corto plazo (30 min a 4 h)
-**173 señales** del 28/10/2026 al 21/12/2026. Acierto (precio a favor al vencer): **52,0 %** · resultado medio con SL/TP tras costes: **-0.28 R** · no se distingue del azar todavía (z = 0.5).
+**174 señales** del 28/10/2026 al 21/12/2026. Acierto (precio a favor al vencer): **52,3 %** · resultado medio con SL/TP tras costes: **-0.28 R** · no se distingue del azar todavía (z = 0.6).
 
 ### Patrones (encontrados en la primera mitad y comprobados en la segunda)
 Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
@@ -245,7 +245,7 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 ### ¿La confianza sirve? (si funciona, los tramos altos deberían acertar más)
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| <52 % | 117 | 50,4 % | -0.39 R |
+| <52 % | 118 | 50,8 % | -0.39 R |
 | 52-55 % | 46 | 56,5 % | -0.02 R |
 | 55-58 % | 10 | 50,0 % | -0.27 R |
 
@@ -256,7 +256,7 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 | USD/JPY | 29 | 69,0 % | -0.04 R |
 | BTC/USDT | 26 | 46,2 % | -0.25 R |
 | XRP/USDT | 20 | 30,0 % | -0.47 R |
-| USD/CHF | 17 | 47,1 % | -0.22 R |
+| USD/CHF | 18 | 50,0 % | -0.22 R |
 | GBP/JPY | 14 | 50,0 % | -0.48 R |
 | EUR/GBP | 8 | 62,5 % | -0.15 R |
 | SOL/USDT | 8 | 75,0 % | -0.16 R |
@@ -267,7 +267,7 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 ### Por temporalidad
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| 5m | 86 | 60,5 % | -0.17 R |
+| 5m | 87 | 60,9 % | -0.17 R |
 | 15m | 68 | 48,5 % | -0.30 R |
 | 1h | 15 | 26,7 % | -0.70 R |
 | 4h | 4 | 25,0 % | -1.02 R |
@@ -275,14 +275,14 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 ### Por plazo
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| 1-2 h | 121 | 53,7 % | -0.20 R |
+| 1-2 h | 122 | 54,1 % | -0.20 R |
 | 30-59 min | 28 | 57,1 % | -0.51 R |
 | 2-4 h | 24 | 37,5 % | -0.42 R |
 
 ### Por estrategia
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| bollinger | 42 | 35,7 % | -0.46 R |
+| bollinger | 43 | 37,2 % | -0.46 R |
 | soportes | 42 | 61,9 % | -0.26 R |
 | barrida | 28 | 50,0 % | -0.26 R |
 | estocastico | 28 | 50,0 % | -0.18 R |
@@ -297,7 +297,7 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 ### Por franja horaria (hora de España)
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| 08-12 h | 48 | 58,3 % | -0.18 R |
+| 08-12 h | 49 | 59,2 % | -0.18 R |
 | 00-04 h | 42 | 66,7 % | -0.21 R |
 | 20-24 h | 25 | 40,0 % | -0.25 R |
 | 04-08 h | 21 | 38,1 % | -0.43 R |
@@ -307,14 +307,14 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 ### Por fuerza de la tendencia (ADX)
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| fuerte (≥25) | 73 | 47,9 % | -0.14 R |
+| fuerte (≥25) | 74 | 48,6 % | -0.14 R |
 | lateral (<20) | 63 | 57,1 % | -0.34 R |
 | débil (20-25) | 37 | 51,4 % | -0.46 R |
 
 ### Por volatilidad
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| normal | 101 | 48,5 % | -0.42 R |
+| normal | 102 | 49,0 % | -0.42 R |
 | alta | 41 | 53,7 % | -0.28 R |
 | baja | 31 | 61,3 % | +0.17 R |
 
@@ -322,19 +322,19 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
 | a favor | 69 | 52,2 % | -0.37 R |
-| sin tendencia | 58 | 53,4 % | -0.13 R |
+| sin tendencia | 59 | 54,2 % | -0.13 R |
 | en contra | 46 | 50,0 % | -0.35 R |
 
 ### Zona premium/discount
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| a favor (barato al comprar / caro al vender) | 120 | 49,2 % | -0.35 R |
+| a favor (barato al comprar / caro al vender) | 121 | 49,6 % | -0.35 R |
 | en contra | 51 | 60,8 % | -0.18 R |
 
 ### Estructura de mercado
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| en contra | 119 | 47,1 % | -0.34 R |
+| en contra | 120 | 47,5 % | -0.34 R |
 | a favor | 54 | 63,0 % | -0.14 R |
 
 ### Los 10 fallos más grandes (para revisar a mano en el gráfico)

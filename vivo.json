@@ -5359,7 +5359,7 @@
   "plan_r": 3.0,
   "plan_esperanza": -0.258,
   "coste_r": 0.015,
-  "resultado_r": null,
+  "resultado_r": -1.015,
   "rasgos": {
    "adx": 20.9,
    "volatilidad_pct": 0.66,
@@ -5367,7 +5367,8 @@
    "estructura": 1,
    "rsi": 52.8,
    "tendencia": 1
-  }
+  },
+  "duracion_velas": 6.0
  },
  {
   "id": "GC=F|4h|2026-12-09T04:00:00+00:00",

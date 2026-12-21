@@ -6430,7 +6430,7 @@
   "plan_r": 1.0,
   "plan_esperanza": -0.44,
   "coste_r": 0.243,
-  "resultado_r": null,
+  "resultado_r": 0.757,
   "rasgos": {
    "adx": 28.6,
    "volatilidad_pct": 0.56,
@@ -6438,7 +6438,8 @@
    "estructura": 1,
    "rsi": 71.4,
    "tendencia": 0
-  }
+  },
+  "duracion_velas": 3.0
  },
  {
   "id": "GC=F|4h|2026-12-21T04:00:00+00:00",
@@ -6460,8 +6461,8 @@
   "sl": 3742.161141467027,
   "tp": 3447.1161849739187,
   "precio_entrada": 3668.39990234375,
-  "precio_salida": null,
-  "resultado": "pendiente",
+  "precio_salida": 3660.300048828125,
+  "resultado": "acierto",
   "elegida": true,
   "plan_r": 3.0,
   "plan_esperanza": -0.265,
@@ -6496,13 +6497,13 @@
   "sl": 45530.14647252505,
   "tp": 44825.96058242485,
   "precio_entrada": 45354.1,
-  "precio_salida": null,
-  "resultado": "pendiente",
+  "precio_salida": 45188.0,
+  "resultado": "acierto",
   "elegida": true,
   "plan_r": 3.0,
   "plan_esperanza": 0.103,
   "coste_r": 0.129,
-  "resultado_r": null,
+  "resultado_r": 1.798,
   "rasgos": {
    "adx": 34.3,
    "volatilidad_pct": 0.78,
@@ -6510,6 +6511,7 @@
    "estructura": -1,
    "rsi": 33.4,
    "tendencia": 1
-  }
+  },
+  "duracion_velas": 50.0
  }
 ]

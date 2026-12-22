@@ -2876,7 +2876,7 @@
   "plan_r": 1.0,
   "plan_esperanza": -0.153,
   "coste_r": 0.078,
-  "resultado_r": null,
+  "resultado_r": 0.922,
   "rasgos": {
    "adx": 29.8,
    "volatilidad_pct": 0.94,
@@ -2884,7 +2884,8 @@
    "estructura": -1,
    "rsi": 53.2,
    "tendencia": 1
-  }
+  },
+  "duracion_velas": 33.0
  },
  {
   "id": "JPY=X|15m|2026-12-18T14:45:00+00:00",

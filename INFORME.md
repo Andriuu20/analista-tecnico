@@ -261,7 +261,7 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 | USD/JPY | 29 | 69,0 % | -0.04 R |
 | BTC/USDT | 27 | 48,1 % | -0.17 R |
 | XRP/USDT | 20 | 30,0 % | -0.47 R |
-| USD/CHF | 19 | 47,4 % | -0.17 R |
+| USD/CHF | 19 | 47,4 % | -0.15 R |
 | GBP/JPY | 14 | 50,0 % | -0.48 R |
 | EUR/GBP | 8 | 62,5 % | -0.15 R |
 | SOL/USDT | 8 | 75,0 % | -0.16 R |
@@ -287,7 +287,7 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 ### Por estrategia
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| bollinger | 44 | 36,4 % | -0.43 R |
+| bollinger | 44 | 36,4 % | -0.41 R |
 | soportes | 43 | 62,8 % | -0.28 R |
 | barrida | 28 | 50,0 % | -0.26 R |
 | estocastico | 28 | 50,0 % | -0.18 R |
@@ -312,14 +312,14 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 ### Por fuerza de la tendencia (ADX)
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| fuerte (≥25) | 76 | 48,7 % | -0.11 R |
+| fuerte (≥25) | 76 | 48,7 % | -0.10 R |
 | lateral (<20) | 64 | 57,8 % | -0.35 R |
 | débil (20-25) | 37 | 51,4 % | -0.46 R |
 
 ### Por volatilidad
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| normal | 105 | 49,5 % | -0.39 R |
+| normal | 105 | 49,5 % | -0.38 R |
 | alta | 41 | 53,7 % | -0.30 R |
 | baja | 31 | 61,3 % | +0.17 R |
 
@@ -333,7 +333,7 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 ### Zona premium/discount
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| a favor (barato al comprar / caro al vender) | 122 | 49,2 % | -0.35 R |
+| a favor (barato al comprar / caro al vender) | 122 | 49,2 % | -0.34 R |
 | en contra | 53 | 62,3 % | -0.14 R |
 
 ### Estructura de mercado

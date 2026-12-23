@@ -6551,5 +6551,41 @@
    "tendencia": 0
   },
   "duracion_velas": 50.0
+ },
+ {
+  "id": "BTCUSDT|5m|2026-12-23T14:30:00+00:00",
+  "activo": "BTC/USDT",
+  "fuente": "binance",
+  "simbolo": "BTCUSDT",
+  "intervalo": "5m",
+  "vela": "2026-12-23T14:30:00+00:00",
+  "entrada": "2026-12-23T14:35:00+00:00",
+  "vencimiento": "2026-12-23T16:15:00+00:00",
+  "accion": "VENDER",
+  "direccion": -1,
+  "horizonte": 20,
+  "confianza": 0.5183,
+  "estrategias": [
+   "ruptura"
+  ],
+  "contexto": 0,
+  "sl": 46565.314694617125,
+  "tp": 45729.055916148616,
+  "precio_entrada": 46356.25,
+  "precio_salida": null,
+  "resultado": "pendiente",
+  "elegida": true,
+  "plan_r": 3.0,
+  "plan_esperanza": -0.242,
+  "coste_r": 0.111,
+  "resultado_r": null,
+  "rasgos": {
+   "adx": 31.4,
+   "volatilidad_pct": 0.81,
+   "zona": "discount",
+   "estructura": -1,
+   "rsi": 21.3,
+   "tendencia": 0
+  }
  }
 ]

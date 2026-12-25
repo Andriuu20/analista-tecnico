@@ -2,7 +2,7 @@
 Generado automáticamente. Un patrón solo cuenta si aparece en la primera mitad de los datos y se repite en la segunda; los fallos sueltos son normales y no se corrigen uno a uno.
 
 ## Simulación sobre el pasado — corto plazo (30 min a 4 h)
-**610 señales** del 22/06/2025 al 24/12/2026. Acierto (precio a favor al vencer): **50,7 %** · resultado medio con SL/TP tras costes: **-0.11 R** · no se distingue del azar todavía (z = 0.3).
+**688 señales** del 22/06/2025 al 25/12/2026. Acierto (precio a favor al vencer): **50,6 %** · resultado medio con SL/TP tras costes: **-0.15 R** · no se distingue del azar todavía (z = 0.3).
 
 ### Patrones (encontrados en la primera mitad y comprobados en la segunda)
 Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
@@ -10,98 +10,98 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 ### ¿La confianza sirve? (si funciona, los tramos altos deberían acertar más)
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| <52 % | 348 | 50,3 % | -0.16 R |
-| 52-55 % | 213 | 52,6 % | -0.09 R |
-| 55-58 % | 40 | 42,5 % | +0.08 R |
-| ≥58 % | 9 | 55,6 % | +0.23 R |
+| <52 % | 443 | 51,2 % | -0.18 R |
+| 52-55 % | 209 | 49,8 % | -0.16 R |
+| 55-58 % | 31 | 45,2 % | +0.32 R |
+| ≥58 % | 5 | 60,0 % | -0.49 R |
 
 ### Por mercado
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| EUR/GBP | 166 | 51,2 % | +0.01 R |
-| GBP/JPY | 142 | 52,1 % | -0.19 R |
-| EUR/JPY | 71 | 36,6 % | -0.27 R |
-| USD/CHF | 60 | 63,3 % | -0.03 R |
-| Oro (XAU/USD) | 56 | 51,8 % | -0.81 R |
-| SOL/USDT | 56 | 50,0 % | -0.03 R |
-| ETH/USDT | 32 | 46,9 % | +0.41 R |
-| BTC/USDT | 15 | 60,0 % | -0.09 R |
-| USD/JPY | 10 | 50,0 % | +0.31 R |
+| EUR/GBP | 148 | 44,6 % | -0.10 R |
+| GBP/JPY | 128 | 53,9 % | -0.16 R |
+| USD/CHF | 115 | 56,5 % | +0.14 R |
+| BTC/USDT | 89 | 51,7 % | -0.22 R |
+| Oro (XAU/USD) | 57 | 49,1 % | -0.90 R |
+| SOL/USDT | 47 | 48,9 % | -0.23 R |
+| EUR/JPY | 40 | 42,5 % | -0.24 R |
+| XRP/USDT | 37 | 54,1 % | -0.12 R |
+| ETH/USDT | 14 | 50,0 % | -0.19 R |
+| USD/JPY | 12 | 58,3 % | -0.04 R |
 | GBP/USD | 1 | 0,0 % | +2.86 R |
-| XRP/USDT | 1 | 0,0 % | -1.05 R |
 
 ### Por temporalidad
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| 1h | 360 | 47,8 % | -0.08 R |
-| 15m | 135 | 50,4 % | -0.02 R |
-| 5m | 64 | 64,1 % | +0.04 R |
-| 4h | 51 | 54,9 % | -0.93 R |
+| 1h | 368 | 47,8 % | -0.18 R |
+| 15m | 181 | 50,3 % | -0.10 R |
+| 5m | 80 | 58,8 % | +0.17 R |
+| 4h | 59 | 57,6 % | -0.73 R |
 
 ### Por plazo
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| 2-4 h | 354 | 48,0 % | -0.16 R |
-| 1-2 h | 241 | 53,9 % | -0.06 R |
-| 30-59 min | 15 | 60,0 % | -0.06 R |
+| 2-4 h | 412 | 48,3 % | -0.25 R |
+| 1-2 h | 215 | 55,3 % | -0.01 R |
+| 30-59 min | 61 | 49,2 % | -0.06 R |
 
 ### Por estrategia
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| bollinger | 330 | 52,4 % | -0.04 R |
-| fibonacci | 101 | 47,5 % | +0.05 R |
-| soportes | 76 | 52,6 % | -0.58 R |
-| estocastico | 41 | 41,5 % | -0.20 R |
-| fvg | 34 | 47,1 % | -0.27 R |
-| bos | 15 | 40,0 % | -0.37 R |
-| ruptura | 9 | 55,6 % | -0.78 R |
-| barrida | 8 | 75,0 % | +0.33 R |
-| divergencia | 5 | 40,0 % | +0.92 R |
-| velas | 2 | 0,0 % | -1.04 R |
-| rsi | 1 | 100,0 % | -1.13 R |
+| bollinger | 292 | 49,3 % | -0.15 R |
+| soportes | 143 | 55,2 % | -0.16 R |
+| estocastico | 98 | 45,9 % | -0.21 R |
+| fibonacci | 97 | 51,5 % | -0.11 R |
+| fvg | 32 | 53,1 % | -0.26 R |
+| bos | 14 | 35,7 % | -0.61 R |
+| velas | 9 | 66,7 % | +0.07 R |
+| rsi | 9 | 22,2 % | -0.18 R |
+| barrida | 4 | 50,0 % | +0.29 R |
+| divergencia | 4 | 25,0 % | +0.43 R |
+| order_block | 1 | 0,0 % | -1.15 R |
 
 ### Por franja horaria (hora de España)
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| 12-16 h | 145 | 46,9 % | -0.03 R |
-| 16-20 h | 130 | 50,8 % | -0.04 R |
-| 08-12 h | 97 | 47,4 % | -0.20 R |
-| 00-04 h | 81 | 50,6 % | -0.29 R |
-| 20-24 h | 81 | 61,7 % | -0.20 R |
-| 04-08 h | 76 | 50,0 % | -0.00 R |
+| 12-16 h | 148 | 43,2 % | -0.04 R |
+| 16-20 h | 143 | 53,8 % | -0.18 R |
+| 08-12 h | 120 | 46,7 % | -0.41 R |
+| 04-08 h | 95 | 53,7 % | -0.05 R |
+| 00-04 h | 94 | 53,2 % | -0.11 R |
+| 20-24 h | 88 | 56,8 % | -0.12 R |
 
 ### Por fuerza de la tendencia (ADX)
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| fuerte (≥25) | 280 | 50,4 % | -0.12 R |
-| lateral (<20) | 224 | 50,9 % | -0.15 R |
-| débil (20-25) | 106 | 50,9 % | -0.03 R |
+| fuerte (≥25) | 320 | 48,1 % | -0.18 R |
+| lateral (<20) | 243 | 51,0 % | -0.23 R |
+| débil (20-25) | 125 | 56,0 % | +0.05 R |
 
 ### Por volatilidad
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| normal | 346 | 52,6 % | -0.09 R |
-| alta | 157 | 46,5 % | -0.14 R |
-| baja | 107 | 50,5 % | -0.13 R |
+| normal | 376 | 49,5 % | -0.15 R |
+| alta | 179 | 50,3 % | -0.14 R |
+| baja | 133 | 54,1 % | -0.18 R |
 
 ### A favor o en contra de la tendencia del plazo mayor
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| a favor | 313 | 52,7 % | -0.17 R |
-| sin tendencia | 211 | 49,3 % | -0.06 R |
-| en contra | 86 | 46,5 % | -0.03 R |
+| a favor | 320 | 51,6 % | -0.25 R |
+| sin tendencia | 261 | 52,9 % | +0.02 R |
+| en contra | 107 | 42,1 % | -0.30 R |
 
 ### Zona premium/discount
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| a favor (barato al comprar / caro al vender) | 427 | 52,0 % | -0.07 R |
-| en contra | 180 | 47,8 % | -0.23 R |
+| a favor (barato al comprar / caro al vender) | 487 | 51,3 % | -0.14 R |
+| en contra | 197 | 48,7 % | -0.21 R |
 
 ### Estructura de mercado
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| en contra | 400 | 50,7 % | -0.08 R |
-| a favor | 210 | 50,5 % | -0.18 R |
+| en contra | 468 | 50,4 % | -0.17 R |
+| a favor | 220 | 50,9 % | -0.13 R |
 
 ### Los 10 fallos más grandes (para revisar a mano en el gráfico)
 | Fecha (España) | Mercado | Velas | Acción | Plazo | Estrategias | Movimiento |
@@ -109,118 +109,115 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 | 19/08 20:00 | SOL/USDT | 1h | VENDER | 180 min | bollinger | -5.31 % |
 | 22/06 10:00 | ETH/USDT | 4h | COMPRAR | 240 min | bollinger | -4.32 % |
 | 25/08 00:00 | SOL/USDT | 1h | VENDER | 180 min | bollinger | -3.12 % |
-| 13/11 01:45 | SOL/USDT | 15m | COMPRAR | 150 min | bollinger | -2.75 % |
+| 15/11 00:00 | BTC/USDT | 1h | COMPRAR | 120 min | bollinger | -2.38 % |
+| 08/10 16:00 | BTC/USDT | 1h | COMPRAR | 120 min | bollinger | -2.12 % |
+| 23/09 15:00 | BTC/USDT | 1h | COMPRAR | 120 min | bollinger | -2.09 % |
 | 22/08 01:00 | SOL/USDT | 1h | VENDER | 180 min | bollinger | -2.04 % |
+| 12/11 13:00 | BTC/USDT | 1h | COMPRAR | 120 min | bollinger | -1.73 % |
 | 21/11 12:15 | ETH/USDT | 15m | VENDER | 75 min | fibonacci | -1.61 % |
 | 21/08 08:00 | SOL/USDT | 1h | VENDER | 180 min | bollinger | -1.60 % |
-| 04/08 22:00 | Oro (XAU/USD) | 4h | VENDER | 240 min | soportes | -1.40 % |
-| 20/07 14:00 | SOL/USDT | 1h | VENDER | 180 min | bollinger | -1.32 % |
-| 09/07 02:00 | ETH/USDT | 4h | VENDER | 240 min | bollinger | -1.28 % |
 
 ## Simulación sobre el pasado — medio plazo (más de 4 h a 5 días)
-**701 señales** del 08/01/2021 al 23/12/2026. Acierto (precio a favor al vencer): **50,5 %** · resultado medio con SL/TP tras costes: **-0.00 R** · no se distingue del azar todavía (z = 0.3).
+**769 señales** del 08/01/2021 al 24/12/2026. Acierto (precio a favor al vencer): **49,9 %** · resultado medio con SL/TP tras costes: **-0.05 R** · no se distingue del azar todavía (z = -0.0).
 
 ### Patrones (encontrados en la primera mitad y comprobados en la segunda)
-| Grupo | Qué hace | Primera mitad | Segunda mitad | Estado |
-|---|---|---|---|---|
-| mercado = **Oro (XAU/USD)** | acierta | 60,4 % en 106 | pocos casos en la segunda mitad | ⏳ faltan datos |
-| franja = **08-12 h** | acierta | 65,9 % en 41 | después 62,0 % en 50 casos | ✅ confirmado |
+Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 
 ### ¿La confianza sirve? (si funciona, los tramos altos deberían acertar más)
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| <52 % | 431 | 50,1 % | -0.02 R |
-| 52-55 % | 240 | 52,1 % | +0.01 R |
-| 55-58 % | 30 | 43,3 % | +0.21 R |
+| <52 % | 465 | 48,4 % | -0.08 R |
+| 52-55 % | 274 | 53,3 % | -0.01 R |
+| 55-58 % | 30 | 43,3 % | -0.06 R |
 
 ### Por mercado
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| USD/CHF | 148 | 52,7 % | -0.03 R |
+| USD/CHF | 145 | 51,0 % | -0.08 R |
 | Oro (XAU/USD) | 128 | 56,2 % | +0.02 R |
-| SOL/USDT | 105 | 57,1 % | +0.05 R |
-| GBP/JPY | 91 | 46,2 % | -0.09 R |
-| ETH/USDT | 63 | 47,6 % | -0.03 R |
-| EUR/JPY | 46 | 39,1 % | -0.16 R |
-| USD/JPY | 38 | 36,8 % | -0.05 R |
-| AUD/USD | 30 | 36,7 % | -0.03 R |
-| EUR/GBP | 21 | 52,4 % | +0.19 R |
-| GBP/USD | 15 | 46,7 % | -0.12 R |
+| GBP/JPY | 121 | 46,3 % | -0.24 R |
+| SOL/USDT | 109 | 57,8 % | -0.00 R |
+| EUR/JPY | 76 | 44,7 % | +0.01 R |
+| ETH/USDT | 71 | 43,7 % | -0.08 R |
+| USD/JPY | 46 | 50,0 % | +0.07 R |
+| AUD/USD | 29 | 37,9 % | +0.01 R |
+| GBP/USD | 27 | 37,0 % | -0.28 R |
 | BTC/USDT | 9 | 77,8 % | +0.74 R |
-| USD/CAD | 7 | 57,1 % | +1.04 R |
+| EUR/GBP | 8 | 37,5 % | -0.07 R |
 
 ### Por temporalidad
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| 4h | 403 | 50,6 % | -0.01 R |
+| 4h | 418 | 50,2 % | -0.02 R |
+| 1h | 146 | 45,9 % | -0.24 R |
 | 1d | 145 | 53,8 % | +0.01 R |
-| 1h | 118 | 49,2 % | +0.02 R |
-| 15m | 35 | 40,0 % | +0.02 R |
+| 15m | 60 | 48,3 % | +0.03 R |
 
 ### Por plazo
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| 2-5 días | 289 | 55,0 % | +0.02 R |
-| 4-12 h | 239 | 46,0 % | -0.04 R |
-| 12-24 h | 133 | 48,9 % | -0.01 R |
-| 1-2 días | 40 | 50,0 % | +0.10 R |
+| 2-5 días | 290 | 55,2 % | +0.01 R |
+| 4-12 h | 260 | 46,9 % | -0.06 R |
+| 12-24 h | 181 | 46,4 % | -0.17 R |
+| 1-2 días | 38 | 47,4 % | +0.10 R |
 
 ### Por estrategia
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| soportes | 334 | 52,1 % | +0.01 R |
-| bollinger | 150 | 54,0 % | +0.10 R |
-| estocastico | 79 | 59,5 % | +0.07 R |
-| ruptura | 45 | 40,0 % | -0.04 R |
-| velas | 32 | 34,4 % | -0.11 R |
+| soportes | 368 | 50,0 % | -0.06 R |
+| bollinger | 141 | 53,2 % | +0.05 R |
+| estocastico | 80 | 58,8 % | -0.08 R |
+| ruptura | 65 | 46,2 % | +0.04 R |
+| velas | 42 | 47,6 % | +0.10 R |
 | fibonacci | 29 | 37,9 % | -0.57 R |
-| barrida | 24 | 45,8 % | +0.14 R |
-| rsi | 7 | 14,3 % | -0.67 R |
-| bos | 6 | 50,0 % | +0.29 R |
-| choch | 4 | 50,0 % | -0.64 R |
+| barrida | 28 | 35,7 % | -0.31 R |
+| choch | 13 | 46,2 % | +0.03 R |
+| rsi | 6 | 16,7 % | -0.85 R |
+| medias | 3 | 100,0 % | -0.06 R |
+| bos | 1 | 0,0 % | -1.03 R |
 
 ### Por franja horaria (hora de España)
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| 04-08 h | 215 | 51,6 % | +0.02 R |
-| 00-04 h | 106 | 46,2 % | -0.14 R |
-| 20-24 h | 99 | 37,4 % | -0.18 R |
-| 12-16 h | 95 | 55,8 % | +0.19 R |
-| 16-20 h | 95 | 48,4 % | +0.01 R |
-| 08-12 h | 91 | 63,7 % | +0.10 R |
+| 04-08 h | 221 | 49,8 % | -0.03 R |
+| 12-16 h | 122 | 53,3 % | +0.07 R |
+| 00-04 h | 121 | 45,5 % | -0.13 R |
+| 20-24 h | 112 | 42,0 % | -0.15 R |
+| 08-12 h | 99 | 61,6 % | +0.03 R |
+| 16-20 h | 94 | 48,9 % | -0.12 R |
 
 ### Por fuerza de la tendencia (ADX)
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| fuerte (≥25) | 293 | 50,5 % | -0.01 R |
-| lateral (<20) | 257 | 54,5 % | -0.02 R |
-| débil (20-25) | 151 | 43,7 % | +0.05 R |
+| fuerte (≥25) | 323 | 48,3 % | -0.05 R |
+| lateral (<20) | 280 | 55,7 % | -0.03 R |
+| débil (20-25) | 166 | 43,4 % | -0.09 R |
 
 ### Por volatilidad
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| normal | 371 | 49,9 % | -0.05 R |
-| baja | 177 | 54,2 % | +0.15 R |
-| alta | 153 | 47,7 % | -0.05 R |
+| normal | 420 | 50,2 % | -0.05 R |
+| baja | 190 | 53,7 % | +0.05 R |
+| alta | 159 | 44,7 % | -0.19 R |
 
 ### A favor o en contra de la tendencia del plazo mayor
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| a favor | 272 | 48,5 % | +0.05 R |
-| sin tendencia | 252 | 53,6 % | +0.06 R |
-| en contra | 177 | 49,2 % | -0.16 R |
+| a favor | 310 | 48,7 % | +0.04 R |
+| sin tendencia | 261 | 52,1 % | -0.06 R |
+| en contra | 198 | 49,0 % | -0.20 R |
 
 ### Zona premium/discount
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| a favor (barato al comprar / caro al vender) | 442 | 52,7 % | +0.00 R |
-| en contra | 254 | 46,9 % | -0.01 R |
+| a favor (barato al comprar / caro al vender) | 455 | 51,4 % | -0.06 R |
+| en contra | 308 | 48,1 % | -0.05 R |
 
 ### Estructura de mercado
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| en contra | 415 | 53,0 % | +0.05 R |
-| a favor | 286 | 46,9 % | -0.07 R |
+| en contra | 430 | 52,6 % | -0.02 R |
+| a favor | 339 | 46,6 % | -0.09 R |
 
 ### Los 10 fallos más grandes (para revisar a mano en el gráfico)
 | Fecha (España) | Mercado | Velas | Acción | Plazo | Estrategias | Movimiento |
@@ -229,8 +226,8 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 | 04/02 01:00 | SOL/USDT | 4h | COMPRAR | 3600 min | bollinger | -14.77 % |
 | 22/08 10:00 | ETH/USDT | 4h | VENDER | 480 min | soportes | -13.06 % |
 | 30/01 05:00 | SOL/USDT | 4h | COMPRAR | 3600 min | bollinger | -11.95 % |
+| 25/08 10:00 | SOL/USDT | 4h | VENDER | 3600 min | bollinger | -10.69 % |
 | 13/11 05:00 | SOL/USDT | 4h | COMPRAR | 3600 min | bollinger | -10.06 % |
-| 25/08 06:00 | SOL/USDT | 4h | VENDER | 3600 min | estocastico | -9.14 % |
 | 30/06 02:00 | SOL/USDT | 4h | VENDER | 3600 min | bollinger | -8.99 % |
 | 20/08 14:00 | SOL/USDT | 4h | VENDER | 3600 min | bollinger | -7.25 % |
 | 26/03 05:00 | Oro (XAU/USD) | 1d | VENDER | 4320 min | soportes | -6.20 % |

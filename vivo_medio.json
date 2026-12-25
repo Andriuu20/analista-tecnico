@@ -3161,8 +3161,8 @@
   "sl": 206.81804970271276,
   "tp": 206.44794150822474,
   "precio_entrada": 206.63299560546875,
-  "precio_salida": null,
-  "resultado": "pendiente",
+  "precio_salida": 206.84500122070312,
+  "resultado": "fallo",
   "elegida": true,
   "plan_r": 1.0,
   "plan_esperanza": -0.146,
@@ -3499,6 +3499,42 @@
    "estructura": -1,
    "rsi": 50.2,
    "tendencia": 0
+  }
+ },
+ {
+  "id": "GBPJPY=X|1h|2026-12-25T02:00:00+00:00",
+  "activo": "GBP/JPY",
+  "fuente": "yahoo",
+  "simbolo": "GBPJPY=X",
+  "intervalo": "1h",
+  "vela": "2026-12-25T02:00:00+00:00",
+  "entrada": "2026-12-25T03:00:00+00:00",
+  "vencimiento": "2026-12-25T23:00:00+00:00",
+  "accion": "VENDER",
+  "direccion": -1,
+  "horizonte": 20,
+  "confianza": 0.5131,
+  "estrategias": [
+   "soportes"
+  ],
+  "contexto": 1,
+  "sl": 207.63158873185677,
+  "tp": 206.05841370954948,
+  "precio_entrada": 206.84500122070312,
+  "precio_salida": null,
+  "resultado": "pendiente",
+  "elegida": true,
+  "plan_r": 1.0,
+  "plan_esperanza": -0.14,
+  "coste_r": 0.053,
+  "resultado_r": null,
+  "rasgos": {
+   "adx": 18.9,
+   "volatilidad_pct": 0.89,
+   "zona": "discount",
+   "estructura": 1,
+   "rsi": 49.7,
+   "tendencia": 1
   }
  }
 ]

@@ -6699,5 +6699,77 @@
    "tendencia": 1
   },
   "duracion_velas": 3.0
+ },
+ {
+  "id": "CHF=X|5m|2026-12-25T00:10:00+00:00",
+  "activo": "USD/CHF",
+  "fuente": "yahoo",
+  "simbolo": "CHF=X",
+  "intervalo": "5m",
+  "vela": "2026-12-25T00:10:00+00:00",
+  "entrada": "2026-12-25T00:15:00+00:00",
+  "vencimiento": "2026-12-25T01:30:00+00:00",
+  "accion": "VENDER",
+  "direccion": -1,
+  "horizonte": 15,
+  "confianza": 0.5033,
+  "estrategias": [
+   "bollinger"
+  ],
+  "contexto": 1,
+  "sl": 0.8639096488857221,
+  "tp": 0.8617110042858269,
+  "precio_entrada": 0.8633599877357483,
+  "precio_salida": null,
+  "resultado": "pendiente",
+  "elegida": true,
+  "plan_r": 3.0,
+  "plan_esperanza": -0.461,
+  "coste_r": 0.236,
+  "resultado_r": null,
+  "rasgos": {
+   "adx": 22.5,
+   "volatilidad_pct": 0.83,
+   "zona": "premium",
+   "estructura": 1,
+   "rsi": 67.3,
+   "tendencia": 1
+  }
+ },
+ {
+  "id": "BTCUSDT|5m|2026-12-25T00:10:00+00:00",
+  "activo": "BTC/USDT",
+  "fuente": "binance",
+  "simbolo": "BTCUSDT",
+  "intervalo": "5m",
+  "vela": "2026-12-25T00:10:00+00:00",
+  "entrada": "2026-12-25T00:15:00+00:00",
+  "vencimiento": "2026-12-25T01:55:00+00:00",
+  "accion": "COMPRAR",
+  "direccion": 1,
+  "horizonte": 20,
+  "confianza": 0.5635,
+  "estrategias": [
+   "fibonacci"
+  ],
+  "contexto": 1,
+  "sl": 48830.04703073941,
+  "tp": 50051.09890778175,
+  "precio_entrada": 49135.31,
+  "precio_salida": null,
+  "resultado": "pendiente",
+  "elegida": true,
+  "plan_r": 3.0,
+  "plan_esperanza": 0.071,
+  "coste_r": 0.08,
+  "resultado_r": null,
+  "rasgos": {
+   "adx": 33.8,
+   "volatilidad_pct": 0.76,
+   "zona": "premium",
+   "estructura": 1,
+   "rsi": 53.3,
+   "tendencia": 1
+  }
  }
 ]

@@ -3525,8 +3525,8 @@
   "sl": 207.63158873185677,
   "tp": 206.05841370954948,
   "precio_entrada": 206.84500122070312,
-  "precio_salida": null,
-  "resultado": "pendiente",
+  "precio_salida": 207.7689971923828,
+  "resultado": "fallo",
   "elegida": true,
   "plan_r": 1.0,
   "plan_esperanza": -0.14,
@@ -3719,6 +3719,78 @@
    "estructura": -1,
    "rsi": 48.0,
    "tendencia": 1
+  }
+ },
+ {
+  "id": "GBPJPY=X|4h|2026-12-28T12:00:00+00:00",
+  "activo": "GBP/JPY",
+  "fuente": "yahoo",
+  "simbolo": "GBPJPY=X",
+  "intervalo": "4h",
+  "vela": "2026-12-28T12:00:00+00:00",
+  "entrada": "2026-12-28T16:00:00+00:00",
+  "vencimiento": "2026-12-29T04:00:00+00:00",
+  "accion": "VENDER",
+  "direccion": -1,
+  "horizonte": 3,
+  "confianza": 0.5312,
+  "estrategias": [
+   "bollinger"
+  ],
+  "contexto": 1,
+  "sl": 208.50101242599024,
+  "tp": 206.87298049393164,
+  "precio_entrada": 207.68699645996094,
+  "precio_salida": null,
+  "resultado": "pendiente",
+  "elegida": true,
+  "plan_r": 1.0,
+  "plan_esperanza": 0.081,
+  "coste_r": 0.051,
+  "resultado_r": null,
+  "rasgos": {
+   "adx": 23.8,
+   "volatilidad_pct": 0.54,
+   "zona": "premium",
+   "estructura": 1,
+   "rsi": 63.5,
+   "tendencia": 1
+  }
+ },
+ {
+  "id": "SOLUSDT|4h|2026-12-28T12:00:00+00:00",
+  "activo": "SOL/USDT",
+  "fuente": "binance",
+  "simbolo": "SOLUSDT",
+  "intervalo": "4h",
+  "vela": "2026-12-28T12:00:00+00:00",
+  "entrada": "2026-12-28T16:00:00+00:00",
+  "vencimiento": "2026-12-31T04:00:00+00:00",
+  "accion": "COMPRAR",
+  "direccion": 1,
+  "horizonte": 15,
+  "confianza": 0.5242,
+  "estrategias": [
+   "estocastico"
+  ],
+  "contexto": -1,
+  "sl": 56.185464776582066,
+  "tp": 67.00360567025379,
+  "precio_entrada": 58.89,
+  "precio_salida": null,
+  "resultado": "pendiente",
+  "elegida": true,
+  "plan_r": 3.0,
+  "plan_esperanza": -0.273,
+  "coste_r": 0.017,
+  "resultado_r": null,
+  "rasgos": {
+   "adx": 19.3,
+   "volatilidad_pct": 0.01,
+   "zona": "premium",
+   "estructura": 1,
+   "rsi": 42.8,
+   "tendencia": -1
   }
  }
 ]

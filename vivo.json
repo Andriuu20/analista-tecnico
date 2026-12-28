@@ -6911,7 +6911,7 @@
   "plan_r": 3.0,
   "plan_esperanza": -0.22,
   "coste_r": 0.067,
-  "resultado_r": null,
+  "resultado_r": -1.067,
   "rasgos": {
    "adx": 26.2,
    "volatilidad_pct": 0.82,
@@ -6919,7 +6919,8 @@
    "estructura": -1,
    "rsi": 38.4,
    "tendencia": 1
-  }
+  },
+  "duracion_velas": 7.0
  },
  {
   "id": "BTCUSDT|15m|2026-12-28T02:15:00+00:00",
@@ -6947,7 +6948,7 @@
   "plan_r": 3.0,
   "plan_esperanza": -0.22,
   "coste_r": 0.071,
-  "resultado_r": null,
+  "resultado_r": -1.071,
   "rasgos": {
    "adx": 28.2,
    "volatilidad_pct": 0.72,
@@ -6955,6 +6956,7 @@
    "estructura": -1,
    "rsi": 32.5,
    "tendencia": 1
-  }
+  },
+  "duracion_velas": 7.0
  }
 ]

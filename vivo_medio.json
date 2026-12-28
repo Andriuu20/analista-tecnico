@@ -2988,7 +2988,7 @@
   "plan_r": 3.0,
   "plan_esperanza": 0.033,
   "coste_r": 0.024,
-  "resultado_r": null,
+  "resultado_r": -1.024,
   "rasgos": {
    "adx": 24.7,
    "volatilidad_pct": 0.08,
@@ -2996,7 +2996,8 @@
    "estructura": 1,
    "rsi": 66.9,
    "tendencia": 1
-  }
+  },
+  "duracion_velas": 20.0
  },
  {
   "id": "SOLUSDT|4h|2026-12-19T16:00:00+00:00",

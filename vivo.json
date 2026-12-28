@@ -6883,5 +6883,41 @@
    "rsi": 42.0,
    "tendencia": 0
   }
+ },
+ {
+  "id": "BTCUSDT|15m|2026-12-27T23:45:00+00:00",
+  "activo": "BTC/USDT",
+  "fuente": "binance",
+  "simbolo": "BTCUSDT",
+  "intervalo": "15m",
+  "vela": "2026-12-27T23:45:00+00:00",
+  "entrada": "2026-12-28T00:00:00+00:00",
+  "vencimiento": "2026-12-28T02:30:00+00:00",
+  "accion": "COMPRAR",
+  "direccion": 1,
+  "horizonte": 10,
+  "confianza": 0.5378,
+  "estrategias": [
+   "estocastico"
+  ],
+  "contexto": 1,
+  "sl": 48914.03666374309,
+  "tp": 50386.69000877072,
+  "precio_entrada": 49282.2,
+  "precio_salida": null,
+  "resultado": "pendiente",
+  "elegida": true,
+  "plan_r": 3.0,
+  "plan_esperanza": -0.22,
+  "coste_r": 0.067,
+  "resultado_r": null,
+  "rasgos": {
+   "adx": 26.2,
+   "volatilidad_pct": 0.82,
+   "zona": "discount",
+   "estructura": -1,
+   "rsi": 38.4,
+   "tendencia": 1
+  }
  }
 ]

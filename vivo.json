@@ -6874,7 +6874,7 @@
   "plan_r": 3.0,
   "plan_esperanza": -0.042,
   "coste_r": 0.13,
-  "resultado_r": null,
+  "resultado_r": 2.87,
   "rasgos": {
    "adx": 33.3,
    "volatilidad_pct": 0.97,
@@ -6882,7 +6882,8 @@
    "estructura": -1,
    "rsi": 42.0,
    "tendencia": 0
-  }
+  },
+  "duracion_velas": 6.0
  },
  {
   "id": "BTCUSDT|15m|2026-12-27T23:45:00+00:00",
@@ -6940,8 +6941,8 @@
   "sl": 48425.98434423942,
   "tp": 49805.28696728173,
   "precio_entrada": 48770.81,
-  "precio_salida": null,
-  "resultado": "pendiente",
+  "precio_salida": 48344.67,
+  "resultado": "fallo",
   "elegida": true,
   "plan_r": 3.0,
   "plan_esperanza": -0.22,

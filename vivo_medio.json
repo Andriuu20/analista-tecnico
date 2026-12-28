@@ -3025,7 +3025,7 @@
   "plan_r": 3.0,
   "plan_esperanza": -0.196,
   "coste_r": 0.024,
-  "resultado_r": null,
+  "resultado_r": -1.024,
   "rasgos": {
    "adx": 24.9,
    "volatilidad_pct": 0.08,
@@ -3033,7 +3033,8 @@
    "estructura": 1,
    "rsi": 63.8,
    "tendencia": 1
-  }
+  },
+  "duracion_velas": 19.0
  },
  {
   "id": "XRPUSDT|4h|2026-12-19T16:00:00+00:00",
@@ -3061,7 +3062,7 @@
   "plan_r": 3.0,
   "plan_esperanza": -0.05,
   "coste_r": 0.029,
-  "resultado_r": null,
+  "resultado_r": -1.029,
   "rasgos": {
    "adx": 33.3,
    "volatilidad_pct": 0.05,
@@ -3069,7 +3070,8 @@
    "estructura": 1,
    "rsi": 60.3,
    "tendencia": 1
-  }
+  },
+  "duracion_velas": 29.0
  },
  {
   "id": "SOLUSDT|4h|2026-12-21T20:00:00+00:00",
@@ -3127,8 +3129,8 @@
   "sl": 0.864544734133978,
   "tp": 0.868857913056464,
   "precio_entrada": 0.8662700057029724,
-  "precio_salida": null,
-  "resultado": "pendiente",
+  "precio_salida": 0.8641999959945679,
+  "resultado": "fallo",
   "elegida": true,
   "plan_r": 1.5,
   "plan_esperanza": -0.196,
@@ -3379,8 +3381,8 @@
   "sl": 0.8233179307615645,
   "tp": 0.7590231038576533,
   "precio_entrada": 0.7976,
-  "precio_salida": null,
-  "resultado": "pendiente",
+  "precio_salida": 0.7828,
+  "resultado": "acierto",
   "elegida": true,
   "plan_r": 1.5,
   "plan_esperanza": -0.098,
@@ -3415,8 +3417,8 @@
   "sl": 207.4862445950003,
   "tp": 206.75774344210907,
   "precio_entrada": 207.1219940185547,
-  "precio_salida": null,
-  "resultado": "pendiente",
+  "precio_salida": 207.3780059814453,
+  "resultado": "fallo",
   "elegida": false,
   "plan_r": 1.0,
   "plan_esperanza": -0.145,
@@ -3559,8 +3561,8 @@
   "sl": 62.62772390468279,
   "tp": 56.07682828595165,
   "precio_entrada": 60.99,
-  "precio_salida": null,
-  "resultado": "pendiente",
+  "precio_salida": 59.38,
+  "resultado": "acierto",
   "elegida": true,
   "plan_r": 3.0,
   "plan_esperanza": -0.196,
@@ -3680,6 +3682,42 @@
    "zona": "premium",
    "estructura": 1,
    "rsi": 51.7,
+   "tendencia": 1
+  }
+ },
+ {
+  "id": "CHF=X|4h|2026-12-28T00:00:00+00:00",
+  "activo": "USD/CHF",
+  "fuente": "yahoo",
+  "simbolo": "CHF=X",
+  "intervalo": "4h",
+  "vela": "2026-12-28T00:00:00+00:00",
+  "entrada": "2026-12-28T04:00:00+00:00",
+  "vencimiento": "2026-12-31T12:00:00+00:00",
+  "accion": "COMPRAR",
+  "direccion": 1,
+  "horizonte": 20,
+  "confianza": 0.5074,
+  "estrategias": [
+   "estocastico"
+  ],
+  "contexto": 1,
+  "sl": 0.8623398243658869,
+  "tp": 0.8669902534375893,
+  "precio_entrada": 0.8641999959945679,
+  "precio_salida": null,
+  "resultado": "pendiente",
+  "elegida": true,
+  "plan_r": 1.5,
+  "plan_esperanza": -0.216,
+  "coste_r": 0.07,
+  "resultado_r": null,
+  "rasgos": {
+   "adx": 23.3,
+   "volatilidad_pct": 0.35,
+   "zona": "discount",
+   "estructura": -1,
+   "rsi": 48.0,
    "tendencia": 1
   }
  }

@@ -6979,13 +6979,13 @@
   "sl": 48653.700622628116,
   "tp": 48213.77813211566,
   "precio_entrada": 48543.72,
-  "precio_salida": null,
-  "resultado": "pendiente",
+  "precio_salida": 48808.49,
+  "resultado": "fallo",
   "elegida": true,
   "plan_r": 3.0,
   "plan_esperanza": -0.037,
   "coste_r": 0.221,
-  "resultado_r": null,
+  "resultado_r": -1.221,
   "rasgos": {
    "adx": 9.5,
    "volatilidad_pct": 0.11,
@@ -6993,6 +6993,7 @@
    "estructura": -1,
    "rsi": 51.1,
    "tendencia": 0
-  }
+  },
+  "duracion_velas": 4.0
  }
 ]

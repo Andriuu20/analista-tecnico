@@ -2694,7 +2694,7 @@
   "plan_r": 1.5,
   "plan_esperanza": -0.204,
   "coste_r": 0.033,
-  "resultado_r": null,
+  "resultado_r": 1.467,
   "rasgos": {
    "adx": 33.8,
    "volatilidad_pct": 0.81,
@@ -2702,7 +2702,8 @@
    "estructura": 1,
    "rsi": 77.5,
    "tendencia": -1
-  }
+  },
+  "duracion_velas": 5.0
  },
  {
   "id": "EURJPY=X|15m|2026-12-17T02:30:00+00:00",
@@ -3604,8 +3605,8 @@
   "sl": 58.70921358736536,
   "tp": 64.95235923790392,
   "precio_entrada": 60.27,
-  "precio_salida": null,
-  "resultado": "pendiente",
+  "precio_salida": 58.96,
+  "resultado": "fallo",
   "elegida": true,
   "plan_r": 3.0,
   "plan_esperanza": -0.235,

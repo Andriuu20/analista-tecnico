@@ -3463,7 +3463,7 @@
   "plan_r": 1.0,
   "plan_esperanza": -0.142,
   "coste_r": 0.092,
-  "resultado_r": null,
+  "resultado_r": 0.908,
   "rasgos": {
    "adx": 19.3,
    "volatilidad_pct": 0.85,
@@ -3471,7 +3471,8 @@
    "estructura": 1,
    "rsi": 44.8,
    "tendencia": 1
-  }
+  },
+  "duracion_velas": 7.0
  },
  {
   "id": "EURGBP=X|1h|2026-12-25T01:00:00+00:00",

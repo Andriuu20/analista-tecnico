@@ -235,7 +235,7 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 | 25/08 06:00 | SOL/USDT | 4h | VENDER | 3600 min | estocastico | -9.14 % |
 
 ## Laboratorio en directo — corto plazo (30 min a 4 h)
-**189 señales** del 28/10/2026 al 28/12/2026. Acierto (precio a favor al vencer): **53,4 %** · resultado medio con SL/TP tras costes: **-0.23 R** · no se distingue del azar todavía (z = 0.9).
+**190 señales** del 28/10/2026 al 30/12/2026. Acierto (precio a favor al vencer): **53,2 %** · resultado medio con SL/TP tras costes: **-0.23 R** · no se distingue del azar todavía (z = 0.9).
 
 ### Patrones (encontrados en la primera mitad y comprobados en la segunda)
 Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
@@ -243,14 +243,14 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 ### ¿La confianza sirve? (si funciona, los tramos altos deberían acertar más)
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| <52 % | 125 | 51,2 % | -0.36 R |
+| <52 % | 126 | 50,8 % | -0.36 R |
 | 52-55 % | 51 | 56,9 % | +0.01 R |
 | 55-58 % | 13 | 61,5 % | +0.10 R |
 
 ### Por mercado
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| BTC/USDT | 38 | 52,6 % | -0.10 R |
+| BTC/USDT | 39 | 51,3 % | -0.10 R |
 | EUR/JPY | 33 | 45,5 % | -0.51 R |
 | USD/JPY | 29 | 69,0 % | -0.04 R |
 | USD/CHF | 20 | 50,0 % | -0.01 R |
@@ -265,7 +265,7 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 ### Por temporalidad
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| 5m | 99 | 62,6 % | -0.06 R |
+| 5m | 100 | 62,0 % | -0.06 R |
 | 15m | 70 | 47,1 % | -0.32 R |
 | 1h | 15 | 26,7 % | -0.70 R |
 | 4h | 5 | 40,0 % | -1.02 R |
@@ -273,7 +273,7 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 ### Por plazo
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| 1-2 h | 134 | 56,0 % | -0.12 R |
+| 1-2 h | 135 | 55,6 % | -0.12 R |
 | 30-59 min | 28 | 57,1 % | -0.51 R |
 | 2-4 h | 27 | 37,0 % | -0.50 R |
 
@@ -284,7 +284,7 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 | soportes | 43 | 62,8 % | -0.28 R |
 | estocastico | 30 | 46,7 % | -0.24 R |
 | barrida | 28 | 50,0 % | -0.26 R |
-| fibonacci | 25 | 68,0 % | +0.10 R |
+| fibonacci | 26 | 65,4 % | +0.10 R |
 | rsi | 11 | 54,5 % | -0.53 R |
 | ruptura | 5 | 60,0 % | -0.33 R |
 | order_block | 4 | 75,0 % | +0.32 R |
@@ -300,40 +300,40 @@ Ningún grupo se aparta claramente del 50 % todavía (o faltan casos).
 | 20-24 h | 27 | 40,7 % | -0.25 R |
 | 04-08 h | 23 | 43,5 % | -0.28 R |
 | 12-16 h | 21 | 42,9 % | -0.56 R |
-| 16-20 h | 18 | 44,4 % | -0.27 R |
+| 16-20 h | 19 | 42,1 % | -0.27 R |
 
 ### Por fuerza de la tendencia (ADX)
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
 | fuerte (≥25) | 83 | 49,4 % | -0.10 R |
-| lateral (<20) | 68 | 58,8 % | -0.31 R |
+| lateral (<20) | 69 | 58,0 % | -0.31 R |
 | débil (20-25) | 38 | 52,6 % | -0.37 R |
 
 ### Por volatilidad
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
 | normal | 111 | 51,4 % | -0.38 R |
-| alta | 45 | 53,3 % | -0.19 R |
+| alta | 46 | 52,2 % | -0.19 R |
 | baja | 33 | 60,6 % | +0.21 R |
 
 ### A favor o en contra de la tendencia del plazo mayor
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| a favor | 78 | 55,1 % | -0.29 R |
+| a favor | 79 | 54,4 % | -0.29 R |
 | sin tendencia | 65 | 53,8 % | -0.07 R |
 | en contra | 46 | 50,0 % | -0.35 R |
 
 ### Zona premium/discount
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
-| a favor (barato al comprar / caro al vender) | 128 | 49,2 % | -0.30 R |
+| a favor (barato al comprar / caro al vender) | 129 | 48,8 % | -0.30 R |
 | en contra | 59 | 64,4 % | -0.12 R |
 
 ### Estructura de mercado
 | Grupo | Casos | Acierto | Resultado medio SL/TP |
 |---|---|---|---|
 | en contra | 124 | 46,8 % | -0.32 R |
-| a favor | 65 | 66,2 % | -0.04 R |
+| a favor | 66 | 65,2 % | -0.04 R |
 
 ### Los 10 fallos más grandes (para revisar a mano en el gráfico)
 | Fecha (España) | Mercado | Velas | Acción | Plazo | Estrategias | Movimiento |

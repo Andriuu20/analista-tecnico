@@ -4524,5 +4524,42 @@
    "rsi": 64.3,
    "tendencia": -1
   }
+ },
+ {
+  "id": "BTCUSDT|4h|2026-12-31T12:00:00+00:00",
+  "activo": "BTC/USDT",
+  "fuente": "binance",
+  "simbolo": "BTCUSDT",
+  "intervalo": "4h",
+  "vela": "2026-12-31T12:00:00+00:00",
+  "entrada": "2026-12-31T16:00:00+00:00",
+  "vencimiento": "2027-01-04T00:00:00+00:00",
+  "accion": "VENDER",
+  "direccion": -1,
+  "horizonte": 20,
+  "confianza": 0.5175,
+  "estrategias": [
+   "bollinger",
+   "estocastico"
+  ],
+  "contexto": 1,
+  "sl": 51005.16114102537,
+  "tp": 45574.27657692391,
+  "precio_entrada": 49647.44,
+  "precio_salida": null,
+  "resultado": "pendiente",
+  "elegida": true,
+  "plan_r": 3.0,
+  "plan_esperanza": 0.003,
+  "coste_r": 0.018,
+  "resultado_r": null,
+  "rasgos": {
+   "adx": 22.4,
+   "volatilidad_pct": 0.41,
+   "zona": "premium",
+   "estructura": 1,
+   "rsi": 53.3,
+   "tendencia": 1
+  }
  }
 ]

@@ -2842,7 +2842,7 @@
   "plan_r": 1.5,
   "plan_esperanza": -0.182,
   "coste_r": 0.07,
-  "resultado_r": null,
+  "resultado_r": -1.07,
   "rasgos": {
    "adx": 23.6,
    "volatilidad_pct": 0.83,
@@ -2850,7 +2850,8 @@
    "estructura": -1,
    "rsi": 51.2,
    "tendencia": 1
-  }
+  },
+  "duracion_velas": 7.0
  },
  {
   "id": "GBPJPY=X|1h|2026-12-18T12:00:00+00:00",
@@ -3716,8 +3717,8 @@
   "sl": 0.8623398243658869,
   "tp": 0.8669902534375893,
   "precio_entrada": 0.8641999959945679,
-  "precio_salida": null,
-  "resultado": "pendiente",
+  "precio_salida": 0.8706899881362915,
+  "resultado": "acierto",
   "elegida": true,
   "plan_r": 1.5,
   "plan_esperanza": -0.216,
@@ -4328,8 +4329,8 @@
   "sl": 206.3286927306,
   "tp": 206.89329213268124,
   "precio_entrada": 206.61099243164062,
-  "precio_salida": null,
-  "resultado": "pendiente",
+  "precio_salida": 206.531005859375,
+  "resultado": "fallo",
   "elegida": true,
   "plan_r": 1.0,
   "plan_esperanza": -0.127,
@@ -4364,8 +4365,8 @@
   "sl": 206.80163702331814,
   "tp": 205.9403673712131,
   "precio_entrada": 206.37100219726562,
-  "precio_salida": null,
-  "resultado": "pendiente",
+  "precio_salida": 206.6790008544922,
+  "resultado": "fallo",
   "elegida": true,
   "plan_r": 1.0,
   "plan_esperanza": -0.127,
@@ -4400,8 +4401,8 @@
   "sl": 205.9647728059144,
   "tp": 206.79923476244497,
   "precio_entrada": 206.3820037841797,
-  "precio_salida": null,
-  "resultado": "pendiente",
+  "precio_salida": 206.60400390625,
+  "resultado": "acierto",
   "elegida": true,
   "plan_r": 1.0,
   "plan_esperanza": -0.127,
@@ -4450,6 +4451,78 @@
    "estructura": 1,
    "rsi": 57.3,
    "tendencia": 1
+  }
+ },
+ {
+  "id": "GBPJPY=X|1h|2026-12-31T13:00:00+00:00",
+  "activo": "GBP/JPY",
+  "fuente": "yahoo",
+  "simbolo": "GBPJPY=X",
+  "intervalo": "1h",
+  "vela": "2026-12-31T13:00:00+00:00",
+  "entrada": "2026-12-31T14:00:00+00:00",
+  "vencimiento": "2027-01-01T10:00:00+00:00",
+  "accion": "VENDER",
+  "direccion": -1,
+  "horizonte": 20,
+  "confianza": 0.5139,
+  "estrategias": [
+   "soportes"
+  ],
+  "contexto": 1,
+  "sl": 206.80704948067157,
+  "tp": 206.40095833182843,
+  "precio_entrada": 206.60400390625,
+  "precio_salida": null,
+  "resultado": "pendiente",
+  "elegida": true,
+  "plan_r": 1.0,
+  "plan_esperanza": -0.128,
+  "coste_r": 0.204,
+  "resultado_r": null,
+  "rasgos": {
+   "adx": 44.1,
+   "volatilidad_pct": 0.61,
+   "zona": "premium",
+   "estructura": -1,
+   "rsi": 53.4,
+   "tendencia": 1
+  }
+ },
+ {
+  "id": "CHF=X|4h|2026-12-31T08:00:00+00:00",
+  "activo": "USD/CHF",
+  "fuente": "yahoo",
+  "simbolo": "CHF=X",
+  "intervalo": "4h",
+  "vela": "2026-12-31T08:00:00+00:00",
+  "entrada": "2026-12-31T12:00:00+00:00",
+  "vencimiento": "2027-01-03T20:00:00+00:00",
+  "accion": "VENDER",
+  "direccion": -1,
+  "horizonte": 20,
+  "confianza": 0.5092,
+  "estrategias": [
+   "estocastico"
+  ],
+  "contexto": -1,
+  "sl": 0.873857160820812,
+  "tp": 0.8659392291095107,
+  "precio_entrada": 0.8706899881362915,
+  "precio_salida": null,
+  "resultado": "pendiente",
+  "elegida": true,
+  "plan_r": 1.5,
+  "plan_esperanza": -0.215,
+  "coste_r": 0.041,
+  "resultado_r": null,
+  "rasgos": {
+   "adx": 17.6,
+   "volatilidad_pct": 0.36,
+   "zona": "premium",
+   "estructura": 1,
+   "rsi": 64.3,
+   "tendencia": -1
   }
  }
 ]

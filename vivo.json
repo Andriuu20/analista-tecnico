@@ -7106,5 +7106,77 @@
    "tendencia": 0
   },
   "duracion_velas": 43.0
+ },
+ {
+  "id": "BTCUSDT|5m|2027-01-01T00:20:00+00:00",
+  "activo": "BTC/USDT",
+  "fuente": "binance",
+  "simbolo": "BTCUSDT",
+  "intervalo": "5m",
+  "vela": "2027-01-01T00:20:00+00:00",
+  "entrada": "2027-01-01T00:25:00+00:00",
+  "vencimiento": "2027-01-01T01:15:00+00:00",
+  "accion": "VENDER",
+  "direccion": -1,
+  "horizonte": 10,
+  "confianza": 0.508,
+  "estrategias": [
+   "fibonacci"
+  ],
+  "contexto": 0,
+  "sl": 49552.6607531797,
+  "tp": 49048.65774046093,
+  "precio_entrada": 49426.66,
+  "precio_salida": null,
+  "resultado": "pendiente",
+  "elegida": true,
+  "plan_r": 3.0,
+  "plan_esperanza": -0.288,
+  "coste_r": 0.196,
+  "resultado_r": null,
+  "rasgos": {
+   "adx": 18.2,
+   "volatilidad_pct": 0.23,
+   "zona": "discount",
+   "estructura": 1,
+   "rsi": 51.0,
+   "tendencia": 0
+  }
+ },
+ {
+  "id": "XRPUSDT|5m|2027-01-01T00:20:00+00:00",
+  "activo": "XRP/USDT",
+  "fuente": "binance",
+  "simbolo": "XRPUSDT",
+  "intervalo": "5m",
+  "vela": "2027-01-01T00:20:00+00:00",
+  "entrada": "2027-01-01T00:25:00+00:00",
+  "vencimiento": "2027-01-01T01:15:00+00:00",
+  "accion": "VENDER",
+  "direccion": -1,
+  "horizonte": 10,
+  "confianza": 0.5588,
+  "estrategias": [
+   "fibonacci"
+  ],
+  "contexto": 1,
+  "sl": 0.7453134271864482,
+  "tp": 0.7320597184406553,
+  "precio_entrada": 0.742,
+  "precio_salida": null,
+  "resultado": "pendiente",
+  "elegida": true,
+  "plan_r": 3.0,
+  "plan_esperanza": -0.106,
+  "coste_r": 0.179,
+  "resultado_r": null,
+  "rasgos": {
+   "adx": 23.8,
+   "volatilidad_pct": 0.0,
+   "zona": "premium",
+   "estructura": -1,
+   "rsi": 58.0,
+   "tendencia": 1
+  }
  }
 ]

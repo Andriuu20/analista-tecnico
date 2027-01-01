@@ -3940,7 +3940,7 @@
   "plan_r": 1.0,
   "plan_esperanza": -0.127,
   "coste_r": 0.098,
-  "resultado_r": null,
+  "resultado_r": 0.902,
   "rasgos": {
    "adx": 35.8,
    "volatilidad_pct": 0.73,
@@ -3948,7 +3948,8 @@
    "estructura": -1,
    "rsi": 34.8,
    "tendencia": 0
-  }
+  },
+  "duracion_velas": 10.0
  },
  {
   "id": "GBPJPY=X|1h|2026-12-30T07:00:00+00:00",
@@ -3976,7 +3977,7 @@
   "plan_r": 1.0,
   "plan_esperanza": -0.127,
   "coste_r": 0.099,
-  "resultado_r": null,
+  "resultado_r": 0.901,
   "rasgos": {
    "adx": 37.8,
    "volatilidad_pct": 0.71,
@@ -3984,7 +3985,8 @@
    "estructura": -1,
    "rsi": 33.3,
    "tendencia": 0
-  }
+  },
+  "duracion_velas": 12.0
  },
  {
   "id": "CHF=X|4h|2026-12-30T04:00:00+00:00",
@@ -4084,7 +4086,7 @@
   "plan_r": 1.0,
   "plan_esperanza": -0.127,
   "coste_r": 0.096,
-  "resultado_r": null,
+  "resultado_r": 0.904,
   "rasgos": {
    "adx": 39.9,
    "volatilidad_pct": 0.73,
@@ -4092,7 +4094,8 @@
    "estructura": -1,
    "rsi": 31.2,
    "tendencia": 0
-  }
+  },
+  "duracion_velas": 11.0
  },
  {
   "id": "EURGBP=X|1h|2026-12-30T08:00:00+00:00",
@@ -4156,7 +4159,7 @@
   "plan_r": 1.0,
   "plan_esperanza": -0.127,
   "coste_r": 0.099,
-  "resultado_r": null,
+  "resultado_r": 0.901,
   "rasgos": {
    "adx": 41.8,
    "volatilidad_pct": 0.7,
@@ -4164,7 +4167,8 @@
    "estructura": -1,
    "rsi": 29.0,
    "tendencia": 0
-  }
+  },
+  "duracion_velas": 13.0
  },
  {
   "id": "GBPJPY=X|1h|2026-12-30T10:00:00+00:00",
@@ -4192,7 +4196,7 @@
   "plan_r": 1.0,
   "plan_esperanza": -0.127,
   "coste_r": 0.188,
-  "resultado_r": null,
+  "resultado_r": 0.812,
   "rasgos": {
    "adx": 43.6,
    "volatilidad_pct": 0.65,
@@ -4200,7 +4204,8 @@
    "estructura": -1,
    "rsi": 34.2,
    "tendencia": 0
-  }
+  },
+  "duracion_velas": 5.0
  },
  {
   "id": "GBPJPY=X|1h|2026-12-30T13:00:00+00:00",
@@ -4228,7 +4233,7 @@
   "plan_r": 1.0,
   "plan_esperanza": -0.127,
   "coste_r": 0.102,
-  "resultado_r": null,
+  "resultado_r": 0.898,
   "rasgos": {
    "adx": 46.9,
    "volatilidad_pct": 0.63,
@@ -4236,7 +4241,8 @@
    "estructura": -1,
    "rsi": 37.3,
    "tendencia": 0
-  }
+  },
+  "duracion_velas": 6.0
  },
  {
   "id": "ETHUSDT|4h|2026-12-30T08:00:00+00:00",
@@ -4474,8 +4480,8 @@
   "sl": 206.80704948067157,
   "tp": 206.40095833182843,
   "precio_entrada": 206.60400390625,
-  "precio_salida": null,
-  "resultado": "pendiente",
+  "precio_salida": 206.30499267578125,
+  "resultado": "acierto",
   "elegida": true,
   "plan_r": 1.0,
   "plan_esperanza": -0.128,
@@ -4583,8 +4589,8 @@
   "sl": 206.85001120441842,
   "tp": 206.40398659831595,
   "precio_entrada": 206.6269989013672,
-  "precio_salida": null,
-  "resultado": "pendiente",
+  "precio_salida": 206.30499267578125,
+  "resultado": "acierto",
   "elegida": true,
   "plan_r": 1.0,
   "plan_esperanza": -0.128,
@@ -4619,8 +4625,8 @@
   "sl": 206.8503394489898,
   "tp": 206.06967397874456,
   "precio_entrada": 206.4600067138672,
-  "precio_salida": null,
-  "resultado": "pendiente",
+  "precio_salida": 206.30499267578125,
+  "resultado": "acierto",
   "elegida": true,
   "plan_r": 1.0,
   "plan_esperanza": -0.128,

@@ -7133,7 +7133,7 @@
   "plan_r": 3.0,
   "plan_esperanza": -0.288,
   "coste_r": 0.196,
-  "resultado_r": null,
+  "resultado_r": 1.683,
   "rasgos": {
    "adx": 18.2,
    "volatilidad_pct": 0.23,
@@ -7141,7 +7141,8 @@
    "estructura": 1,
    "rsi": 51.0,
    "tendencia": 0
-  }
+  },
+  "duracion_velas": 50.0
  },
  {
   "id": "XRPUSDT|5m|2027-01-01T00:20:00+00:00",
@@ -7169,7 +7170,7 @@
   "plan_r": 3.0,
   "plan_esperanza": -0.106,
   "coste_r": 0.179,
-  "resultado_r": null,
+  "resultado_r": 0.304,
   "rasgos": {
    "adx": 23.8,
    "volatilidad_pct": 0.0,
@@ -7177,6 +7178,7 @@
    "estructura": -1,
    "rsi": 58.0,
    "tendencia": 1
-  }
+  },
+  "duracion_velas": 50.0
  }
 ]

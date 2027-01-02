@@ -4647,5 +4647,41 @@
    "rsi": 48.4,
    "tendencia": 1
   }
+ },
+ {
+  "id": "SOLUSDT|4h|2027-01-02T12:00:00+00:00",
+  "activo": "SOL/USDT",
+  "fuente": "binance",
+  "simbolo": "SOLUSDT",
+  "intervalo": "4h",
+  "vela": "2027-01-02T12:00:00+00:00",
+  "entrada": "2027-01-02T16:00:00+00:00",
+  "vencimiento": "2027-01-05T04:00:00+00:00",
+  "accion": "COMPRAR",
+  "direccion": 1,
+  "horizonte": 15,
+  "confianza": 0.5218,
+  "estrategias": [
+   "estocastico"
+  ],
+  "contexto": -1,
+  "sl": 55.34090598453455,
+  "tp": 62.537282046396356,
+  "precio_entrada": 57.14,
+  "precio_salida": null,
+  "resultado": "pendiente",
+  "elegida": true,
+  "plan_r": 3.0,
+  "plan_esperanza": -0.297,
+  "coste_r": 0.025,
+  "resultado_r": null,
+  "rasgos": {
+   "adx": 17.8,
+   "volatilidad_pct": 0.09,
+   "zona": "discount",
+   "estructura": -1,
+   "rsi": 35.5,
+   "tendencia": -1
+  }
  }
 ]

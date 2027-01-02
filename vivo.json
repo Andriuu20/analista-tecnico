@@ -7217,5 +7217,41 @@
    "tendencia": 1
   },
   "duracion_velas": 48.0
+ },
+ {
+  "id": "XRPUSDT|5m|2027-01-02T13:55:00+00:00",
+  "activo": "XRP/USDT",
+  "fuente": "binance",
+  "simbolo": "XRPUSDT",
+  "intervalo": "5m",
+  "vela": "2027-01-02T13:55:00+00:00",
+  "entrada": "2027-01-02T14:00:00+00:00",
+  "vencimiento": "2027-01-02T14:50:00+00:00",
+  "accion": "VENDER",
+  "direccion": -1,
+  "horizonte": 10,
+  "confianza": 0.5523,
+  "estrategias": [
+   "fibonacci"
+  ],
+  "contexto": 1,
+  "sl": 0.7233132830499056,
+  "tp": 0.7124601508502834,
+  "precio_entrada": 0.7206,
+  "precio_salida": null,
+  "resultado": "pendiente",
+  "elegida": true,
+  "plan_r": 3.0,
+  "plan_esperanza": -0.272,
+  "coste_r": 0.212,
+  "resultado_r": null,
+  "rasgos": {
+   "adx": 25.5,
+   "volatilidad_pct": 0.41,
+   "zona": "discount",
+   "estructura": 1,
+   "rsi": 45.6,
+   "tendencia": 1
+  }
  }
 ]
